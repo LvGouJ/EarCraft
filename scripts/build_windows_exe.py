@@ -80,6 +80,9 @@ def stage_bundle(destination):
 
 
 def main(argv=None):
+    for stream in (sys.stdout, sys.stderr):
+        if stream is not None and hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="replace")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--stage-only", type=Path, metavar="DIR")
     args = parser.parse_args(argv)

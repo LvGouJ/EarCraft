@@ -91,8 +91,10 @@ class DesktopPortableTests(unittest.TestCase):
 
     def test_stage_only_clean_catalog_and_helpers(self):
         output = self.temporary() / "stage"
-        subprocess.run([sys.executable, "-B", "scripts/build_windows_exe.py", "--stage-only", str(output)],
-                       cwd=ROOT, check=True, capture_output=True)
+        completed = subprocess.run(
+            [sys.executable, "-B", "scripts/build_windows_exe.py", "--stage-only", str(output)],
+            cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+        self.assertEqual(completed.returncode, 0, msg=f"{completed.stdout}\n{completed.stderr}")
         with closing(sqlite3.connect(output / "data" / "earcraft.sqlite3")) as db:
             self.assertEqual(db.execute("SELECT count(*) FROM clips").fetchone()[0], 14)
             self.assertEqual(db.execute("SELECT count(*) FROM review_attempts").fetchone()[0], 0)

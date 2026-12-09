@@ -54,10 +54,9 @@ def _open_browser_when_ready(port):
 
 def main(argv=None):
     frozen = getattr(sys, "frozen", False)
-    if frozen:
-        for stream in (sys.stdout, sys.stderr):
-            if stream is not None and hasattr(stream, "reconfigure"):
-                stream.reconfigure(encoding="utf-8")
+    for stream in (sys.stdout, sys.stderr):
+        if stream is not None and hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="replace")
     parser = argparse.ArgumentParser(description="启动本机 EarCraft")
     parser.add_argument("--host", default=None)
     parser.add_argument("--lan", action="store_true", help="允许同一局域网的手机和平板连接")
