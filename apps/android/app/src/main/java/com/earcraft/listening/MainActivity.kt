@@ -127,7 +127,7 @@ class MainActivity : ComponentActivity() {
                 filename.matches(Regex("earcraft-report-[0-9]{8}\\.json")) &&
                     mimeType.startsWith("application/json") -> "application/json"
                 filename.endsWith(".srt") && !filename.any { it == '/' || it == '\\' || it.isISOControl() } &&
-                    mimeType.startsWith("text/plain") -> "application/x-subrip"
+                    (mimeType.startsWith("text/plain") || mimeType.startsWith("application/x-subrip")) -> "application/x-subrip"
                 else -> return@runOnUiThread
             }
             val intent = Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE)

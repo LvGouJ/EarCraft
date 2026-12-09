@@ -111,7 +111,7 @@ class ExportBridge {
   save(filename: string, content: string, mimeType: string): void {
     const report = /^earcraft-report-[0-9]{8}\.json$/.test(filename) && mimeType.startsWith('application/json');
     const subtitles = filename.endsWith('.srt') && !/[/\\\u0000-\u001f\u007f]/.test(filename) &&
-      mimeType.startsWith('text/plain');
+      (mimeType.startsWith('text/plain') || mimeType.startsWith('application/x-subrip'));
     if (!this.busy && (report || subtitles)) this.saveDocument(filename, content);
   }
 
