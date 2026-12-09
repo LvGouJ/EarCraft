@@ -1,0 +1,8 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "earcraft",
+  "version": "1.0.0",
+  "description": "EarCraft 离线听力训练",
+  "dependencies": {},
+  "devDependencies": {}
+}

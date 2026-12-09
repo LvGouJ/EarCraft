@@ -1,0 +1,6042 @@
+{
+  "clips": [
+    {
+      "id": "l0_holdout",
+      "title": "换声线动作指令 · Ben",
+      "pack_id": "l0_actions",
+      "level": "L0",
+      "asset_ref": "demo/l0_holdout.wav",
+      "start_ms": 0,
+      "end_ms": 5533,
+      "created_at": "2026-12-09T01:31:55.303523+00:00",
+      "source_rights": {
+        "is_demo": true,
+        "license": "Built-in Demo Audio (Windows SAPI + DSP)",
+        "note": "内置可运行演示音频；真实语料请按 README 指引导入 Tatoeba / Open Yap 1K / AMI Meeting Corpus 并核对授权。",
+        "synthesis_engine": "windows_sapi"
+      },
+      "turns": [
+        {
+          "turn_id": "l0_holdout-1",
+          "speaker_id": "ben",
+          "speaker_name": "Ben",
+          "text": "Close the door.",
+          "text_status": "verified",
+          "start_ms": 0,
+          "end_ms": 830
+        },
+        {
+          "turn_id": "l0_holdout-2",
+          "speaker_id": "ben",
+          "speaker_name": "Ben",
+          "text": "Stand up quickly.",
+          "text_status": "verified",
+          "start_ms": 1180,
+          "end_ms": 2326
+        },
+        {
+          "turn_id": "l0_holdout-3",
+          "speaker_id": "ben",
+          "speaker_name": "Ben",
+          "text": "Sit down, please.",
+          "text_status": "verified",
+          "start_ms": 2676,
+          "end_ms": 4359
+        },
+        {
+          "turn_id": "l0_holdout-4",
+          "speaker_id": "ben",
+          "speaker_name": "Ben",
+          "text": "Open the window.",
+          "text_status": "verified",
+          "start_ms": 4709,
+          "end_ms": 5533
+        }
+      ],
+      "visual_aid": {
+        "l0_holdout-1": "close_door",
+        "l0_holdout-2": "stand_up",
+        "l0_holdout-3": "sit_down",
+        "l0_holdout-4": "open_window"
+      }
+    },
+    {
+      "id": "l0_primary",
+      "title": "高频动作指令 · Alice",
+      "pack_id": "l0_actions",
+      "level": "L0",
+      "asset_ref": "demo/l0_primary.wav",
+      "start_ms": 0,
+      "end_ms": 5533,
+      "created_at": "2026-12-09T01:31:55.303523+00:00",
+      "source_rights": {
+        "is_demo": true,
+        "license": "Built-in Demo Audio (Windows SAPI + DSP)",
+        "note": "内置可运行演示音频；真实语料请按 README 指引导入 Tatoeba / Open Yap 1K / AMI Meeting Corpus 并核对授权。",
+        "synthesis_engine": "windows_sapi"
+      },
+      "turns": [
+        {
+          "turn_id": "l0_primary-1",
+          "speaker_id": "alice",
+          "speaker_name": "Alice",
+          "text": "Sit down, please.",
+          "text_status": "verified",
+          "start_ms": 0,
+          "end_ms": 1683
+        },
+        {
+          "turn_id": "l0_primary-2",
+          "speaker_id": "alice",
+          "speaker_name": "Alice",
+          "text": "Stand up quickly.",
+          "text_status": "verified",
+          "start_ms": 2033,
+          "end_ms": 3179
+        },
+        {
+          "turn_id": "l0_primary-3",
+          "speaker_id": "alice",
+          "speaker_name": "Alice",
+          "text": "Open the window.",
+          "text_status": "verified",
+          "start_ms": 3529,
+          "end_ms": 4353
+        },
+        {
+          "turn_id": "l0_primary-4",
+          "speaker_id": "alice",
+          "speaker_name": "Alice",
+          "text": "Close the door.",
+          "text_status": "verified",
+          "start_ms": 4703,
+          "end_ms": 5533
+        }
+      ],
+      "visual_aid": {
+        "l0_primary-1": "sit_down",
+        "l0_primary-2": "stand_up",
+        "l0_primary-3": "open_window",
+        "l0_primary-4": "close_door"
+      }
+    },
+    {
+      "id": "adv_holdout_call",
+      "title": "支持团队电话更新 · David",
+      "pack_id": "adv_meeting",
+      "level": "advanced",
+      "asset_ref": "demo/adv_holdout_call.wav",
+      "start_ms": 0,
+      "end_ms": 23632,
+      "created_at": "2026-12-09T01:31:55.305073+00:00",
+      "source_rights": {
+        "is_demo": true,
+        "license": "Built-in Demo Audio (Windows SAPI + DSP)",
+        "note": "内置可运行演示音频；真实语料请按 README 指引导入 Tatoeba / Open Yap 1K / AMI Meeting Corpus 并核对授权。",
+        "synthesis_engine": "windows_sapi"
+      },
+      "turns": [
+        {
+          "turn_id": "adv_holdout_call-1",
+          "speaker_id": "david",
+          "speaker_name": "David",
+          "text": "Hi, a quick update from support. We have enough people for the Tuesday launch.",
+          "text_status": "verified",
+          "start_ms": 0,
+          "end_ms": 5348
+        },
+        {
+          "turn_id": "adv_holdout_call-2",
+          "speaker_id": "david",
+          "speaker_name": "David",
+          "text": "Please hold the mobile build until the network test passes. The web build can go ahead.",
+          "text_status": "verified",
+          "start_ms": 5698,
+          "end_ms": 11043
+        },
+        {
+          "turn_id": "adv_holdout_call-3",
+          "speaker_id": "david",
+          "speaker_name": "David",
+          "text": "Maya will check the fix at three this afternoon. I'll send the customer notice at five if Maya gives the all clear.",
+          "text_status": "verified",
+          "start_ms": 11393,
+          "end_ms": 18134
+        },
+        {
+          "turn_id": "adv_holdout_call-4",
+          "speaker_id": "david",
+          "speaker_name": "David",
+          "text": "If the test fails, call me first so support can update the message before it goes out.",
+          "text_status": "verified",
+          "start_ms": 18484,
+          "end_ms": 23632
+        }
+      ],
+      "visual_aid": null
+    },
+    {
+      "id": "adv_meeting_3m",
+      "title": "上线决策会议 · Alice、Ben、Claire",
+      "pack_id": "adv_meeting",
+      "level": "advanced",
+      "asset_ref": "demo/adv_meeting_3m.wav",
+      "start_ms": 0,
+      "end_ms": 165000,
+      "created_at": "2026-12-09T01:31:55.305073+00:00",
+      "source_rights": {
+        "is_demo": true,
+        "license": "Built-in Demo Audio (Windows SAPI + DSP)",
+        "note": "内置可运行演示音频；真实语料请按 README 指引导入 Tatoeba / Open Yap 1K / AMI Meeting Corpus 并核对授权。",
+        "synthesis_engine": "windows_sapi"
+      },
+      "turns": [
+        {
+          "turn_id": "adv_meeting_3m-1",
+          "speaker_id": "alice",
+          "speaker_name": "Alice",
+          "text": "Thanks for joining. We need a launch decision today, and I'd like to leave with a clear owner for each next step.",
+          "text_status": "verified",
+          "start_ms": 0,
+          "end_ms": 7659
+        },
+        {
+          "turn_id": "adv_meeting_3m-2",
+          "speaker_id": "ben",
+          "speaker_name": "Ben",
+          "text": "I still think we should launch on Friday. The support team has people ready, and our customers already expect an update.",
+          "text_status": "verified",
+          "start_ms": 8009,
+          "end_ms": 16519
+        },
+        {
+          "turn_id": "adv_meeting_3m-3",
+          "speaker_id": "claire",
+          "speaker_name": "Claire",
+          "text": "I see your point, though I'm slightly hesitant to sign off before we see how the latest mobile build holds up on older phones.",
+          "text_status": "verified",
+          "start_ms": 16869,
+          "end_ms": 23846
+        },
+        {
+          "turn_id": "adv_meeting_3m-4",
+          "speaker_id": "ben",
+          "speaker_name": "Ben",
+          "text": "Can I jump in? The last test passed on my phone. Is the older phone test really enough to change our date?",
+          "text_status": "verified",
+          "start_ms": 23196,
+          "end_ms": 31580
+        },
+        {
+          "turn_id": "adv_meeting_3m-5",
+          "speaker_id": "alice",
+          "speaker_name": "Alice",
+          "text": "It could be. Claire, can you share the crash numbers and tell us which group you tested?",
+          "text_status": "verified",
+          "start_ms": 31930,
+          "end_ms": 38226
+        },
+        {
+          "turn_id": "adv_meeting_3m-6",
+          "speaker_id": "claire",
+          "speaker_name": "Claire",
+          "text": "The old build was at one percent. The new build hit six percent on older phones using a slow connection.",
+          "text_status": "verified",
+          "start_ms": 38576,
+          "end_ms": 44748
+        },
+        {
+          "turn_id": "adv_meeting_3m-7",
+          "speaker_id": "ben",
+          "speaker_name": "Ben",
+          "text": "Six percent? Just to check, is that six percent of all sessions or just the test group on older phones?",
+          "text_status": "verified",
+          "start_ms": 45098,
+          "end_ms": 53277
+        },
+        {
+          "turn_id": "adv_meeting_3m-8",
+          "speaker_id": "claire",
+          "speaker_name": "Claire",
+          "text": "Just that group. The app crashes when a user opens the home screen after losing the network.",
+          "text_status": "verified",
+          "start_ms": 53627,
+          "end_ms": 59316
+        },
+        {
+          "turn_id": "adv_meeting_3m-9",
+          "speaker_id": "alice",
+          "speaker_name": "Alice",
+          "text": "That group includes some of our biggest customers. If they can't open the app, support can't solve it on the phone.",
+          "text_status": "verified",
+          "start_ms": 59666,
+          "end_ms": 67718
+        },
+        {
+          "turn_id": "adv_meeting_3m-10",
+          "speaker_id": "ben",
+          "speaker_name": "Ben",
+          "text": "All right. With that crash rate, I take back what I said. Let's move the launch from Friday to Tuesday.",
+          "text_status": "verified",
+          "start_ms": 68068,
+          "end_ms": 76611
+        },
+        {
+          "turn_id": "adv_meeting_3m-11",
+          "speaker_id": "alice",
+          "speaker_name": "Alice",
+          "text": "Tuesday works if we keep the fix small. When you say freeze the build, do you mean the web build too?",
+          "text_status": "verified",
+          "start_ms": 76961,
+          "end_ms": 84122
+        },
+        {
+          "turn_id": "adv_meeting_3m-12",
+          "speaker_id": "ben",
+          "speaker_name": "Ben",
+          "text": "No. Freeze the mobile build only. The web build can keep moving because it doesn't share that code.",
+          "text_status": "verified",
+          "start_ms": 84472,
+          "end_ms": 92087
+        },
+        {
+          "turn_id": "adv_meeting_3m-13",
+          "speaker_id": "claire",
+          "speaker_name": "Claire",
+          "text": "I'll verify the hotfix at four this afternoon. I'll test the older phones with a slow connection, then report back here.",
+          "text_status": "verified",
+          "start_ms": 92437,
+          "end_ms": 99941
+        },
+        {
+          "turn_id": "adv_meeting_3m-14",
+          "speaker_id": "alice",
+          "speaker_name": "Alice",
+          "text": "I'll send the customer notice at six this evening. I'll give them the Tuesday date and a short reason for the delay.",
+          "text_status": "verified",
+          "start_ms": 100291,
+          "end_ms": 107416
+        },
+        {
+          "turn_id": "adv_meeting_3m-15",
+          "speaker_id": "ben",
+          "speaker_name": "Ben",
+          "text": "Good. I'll freeze the mobile build as soon as we end this call, and I'll tell the support team about the change.",
+          "text_status": "verified",
+          "start_ms": 107766,
+          "end_ms": 115471
+        },
+        {
+          "turn_id": "adv_meeting_3m-16",
+          "speaker_id": "claire",
+          "speaker_name": "Claire",
+          "text": "What should we do if the crash rate is still high after the fix? I'd like us to agree on that now.",
+          "text_status": "verified",
+          "start_ms": 115821,
+          "end_ms": 121293
+        },
+        {
+          "turn_id": "adv_meeting_3m-17",
+          "speaker_id": "alice",
+          "speaker_name": "Alice",
+          "text": "If it stays above one percent, we'll keep the mobile build frozen and meet again tomorrow morning.",
+          "text_status": "verified",
+          "start_ms": 121643,
+          "end_ms": 127604
+        },
+        {
+          "turn_id": "adv_meeting_3m-18",
+          "speaker_id": "ben",
+          "speaker_name": "Ben",
+          "text": "That sounds fair. We can still prepare the release notes today, then update them after Claire posts her results.",
+          "text_status": "verified",
+          "start_ms": 127954,
+          "end_ms": 136094
+        },
+        {
+          "turn_id": "adv_meeting_3m-19",
+          "speaker_id": "claire",
+          "speaker_name": "Claire",
+          "text": "I'll put the device list and the crash numbers in the same note so support can answer questions from customers.",
+          "text_status": "verified",
+          "start_ms": 136444,
+          "end_ms": 142039
+        },
+        {
+          "turn_id": "adv_meeting_3m-20",
+          "speaker_id": "alice",
+          "speaker_name": "Alice",
+          "text": "To recap, Tuesday is the plan. Ben freezes mobile, Claire verifies the hotfix at four, and I send the notice at six.",
+          "text_status": "verified",
+          "start_ms": 142389,
+          "end_ms": 152360
+        },
+        {
+          "turn_id": "adv_meeting_3m-21",
+          "speaker_id": "ben",
+          "speaker_name": "Ben",
+          "text": "Agreed. I'll post when the freeze is in place so nobody starts a new mobile build by mistake.",
+          "text_status": "verified",
+          "start_ms": 152710,
+          "end_ms": 159278
+        },
+        {
+          "turn_id": "adv_meeting_3m-22",
+          "speaker_id": "claire",
+          "speaker_name": "Claire",
+          "text": "Great. I'll run the network test first and write down the results before I leave for the day.",
+          "text_status": "verified",
+          "start_ms": 159628,
+          "end_ms": 165000
+        }
+      ],
+      "visual_aid": null
+    },
+    {
+      "id": "core_holdout",
+      "title": "咖啡馆新例句 · Claire",
+      "pack_id": "core_connected",
+      "level": "core",
+      "asset_ref": "demo/core_holdout.wav",
+      "start_ms": 0,
+      "end_ms": 8714,
+      "created_at": "2026-12-09T01:31:55.305073+00:00",
+      "source_rights": {
+        "is_demo": true,
+        "license": "Built-in Demo Audio (Windows SAPI + DSP)",
+        "note": "内置可运行演示音频；真实语料请按 README 指引导入 Tatoeba / Open Yap 1K / AMI Meeting Corpus 并核对授权。",
+        "synthesis_engine": "windows_sapi"
+      },
+      "turns": [
+        {
+          "turn_id": "core_holdout-1",
+          "speaker_id": "claire",
+          "speaker_name": "Claire",
+          "text": "I could take the early train, but I couldn't find my ticket.",
+          "text_status": "verified",
+          "start_ms": 0,
+          "end_ms": 2953
+        },
+        {
+          "turn_id": "core_holdout-2",
+          "speaker_id": "claire",
+          "speaker_name": "Claire",
+          "text": "I couldn't hear the name over the music.",
+          "text_status": "verified",
+          "start_ms": 3303,
+          "end_ms": 4885
+        },
+        {
+          "turn_id": "core_holdout-3",
+          "speaker_id": "claire",
+          "speaker_name": "Claire",
+          "text": "I'm gonna leave a note before I go.",
+          "text_status": "verified",
+          "start_ms": 5235,
+          "end_ms": 6769
+        },
+        {
+          "turn_id": "core_holdout-4",
+          "speaker_id": "claire",
+          "speaker_name": "Claire",
+          "text": "Did you save a copy of the receipt?",
+          "text_status": "verified",
+          "start_ms": 7119,
+          "end_ms": 8714
+        }
+      ],
+      "visual_aid": null
+    },
+    {
+      "id": "core_primary",
+      "title": "连读和弱读 · Alice 与 Ben",
+      "pack_id": "core_connected",
+      "level": "core",
+      "asset_ref": "demo/core_primary.wav",
+      "start_ms": 0,
+      "end_ms": 16742,
+      "created_at": "2026-12-09T01:31:55.305073+00:00",
+      "source_rights": {
+        "is_demo": true,
+        "license": "Built-in Demo Audio (Windows SAPI + DSP)",
+        "note": "内置可运行演示音频；真实语料请按 README 指引导入 Tatoeba / Open Yap 1K / AMI Meeting Corpus 并核对授权。",
+        "synthesis_engine": "windows_sapi"
+      },
+      "turns": [
+        {
+          "turn_id": "core_primary-1",
+          "speaker_id": "alice",
+          "speaker_name": "Alice",
+          "text": "I could finish the draft by noon, actually I couldn't reach the client.",
+          "text_status": "verified",
+          "start_ms": 0,
+          "end_ms": 4721,
+          "audio_spans": {
+            "could": {
+              "start_ms": 266,
+              "end_ms": 649,
+              "quote": "could"
+            },
+            "couldnt": {
+              "start_ms": 3215,
+              "end_ms": 3752,
+              "quote": "couldn't"
+            }
+          }
+        },
+        {
+          "turn_id": "core_primary-2",
+          "speaker_id": "ben",
+          "speaker_name": "Ben",
+          "text": "Are you gonna send the notes today, or are we going to review them tomorrow?",
+          "text_status": "verified",
+          "start_ms": 5071,
+          "end_ms": 9928,
+          "audio_spans": {
+            "gonna": {
+              "start_ms": 5561,
+              "end_ms": 5983,
+              "quote": "gonna"
+            },
+            "going_to": {
+              "start_ms": 8153,
+              "end_ms": 8818,
+              "quote": "going to"
+            }
+          }
+        },
+        {
+          "turn_id": "core_primary-3",
+          "speaker_id": "alice",
+          "speaker_name": "Alice",
+          "text": "Did you check the server logs before you left?",
+          "text_status": "verified",
+          "start_ms": 10278,
+          "end_ms": 12854,
+          "audio_spans": {
+            "did_you": {
+              "start_ms": 10278,
+              "end_ms": 10792,
+              "quote": "Did you"
+            }
+          }
+        },
+        {
+          "turn_id": "core_primary-4",
+          "speaker_id": "ben",
+          "speaker_name": "Ben",
+          "text": "I checked them before lunch. The server looks fine now.",
+          "text_status": "verified",
+          "start_ms": 13204,
+          "end_ms": 16742
+        }
+      ],
+      "visual_aid": null
+    },
+    {
+      "id": "real_libri_747815d672140936e580",
+      "title": "LibriSpeech · Been looking up tooms county",
+      "pack_id": "real_librispeech_core",
+      "level": "core",
+      "asset_ref": "real/librispeech/real_libri_747815d672140936e580.flac",
+      "start_ms": 0,
+      "end_ms": 2455,
+      "created_at": "2026-12-09T02:35:40.779934+00:00",
+      "source_rights": {
+        "is_demo": false,
+        "corpus": "LibriSpeech ASR",
+        "license": "CC-BY-4.0",
+        "attribution": "Vassil Panayotov et al. (openslr/librispeech_asr)",
+        "url": "https://huggingface.co/datasets/openslr/librispeech_asr",
+        "split": "test.clean"
+      },
+      "turns": [
+        {
+          "turn_id": "real_libri_747815d672140936e580_1",
+          "speaker_id": "1995",
+          "speaker_name": "LibriSpeech 1995",
+          "start_ms": 0,
+          "end_ms": 2455,
+          "text": "Been looking up tooms county",
+          "text_status": "verified"
+        }
+      ],
+      "visual_aid": null
+    },
+    {
+      "id": "real_libri_fc77374eb62e247436e4",
+      "title": "LibriSpeech · I didn't preach without direction",
+      "pack_id": "real_librispeech_core",
+      "level": "core",
+      "asset_ref": "real/librispeech/real_libri_fc77374eb62e247436e4.flac",
+      "start_ms": 0,
+      "end_ms": 2385,
+      "created_at": "2026-12-09T02:35:40.781902+00:00",
+      "source_rights": {
+        "is_demo": false,
+        "corpus": "LibriSpeech ASR",
+        "license": "CC-BY-4.0",
+        "attribution": "Vassil Panayotov et al. (openslr/librispeech_asr)",
+        "url": "https://huggingface.co/datasets/openslr/librispeech_asr",
+        "split": "test.clean"
+      },
+      "turns": [
+        {
+          "turn_id": "real_libri_fc77374eb62e247436e4_1",
+          "speaker_id": "2094",
+          "speaker_name": "LibriSpeech 2094",
+          "start_ms": 0,
+          "end_ms": 2385,
+          "text": "I didn't preach without direction",
+          "text_status": "verified"
+        }
+      ],
+      "visual_aid": null
+    },
+    {
+      "id": "real_libri_5f6a5eab6272de2ee540",
+      "title": "LibriSpeech · The horizon seems extremely distant",
+      "pack_id": "real_librispeech_core",
+      "level": "core",
+      "asset_ref": "real/librispeech/real_libri_5f6a5eab6272de2ee540.flac",
+      "start_ms": 0,
+      "end_ms": 3070,
+      "created_at": "2026-12-09T02:35:40.783177+00:00",
+      "source_rights": {
+        "is_demo": false,
+        "corpus": "LibriSpeech ASR",
+        "license": "CC-BY-4.0",
+        "attribution": "Vassil Panayotov et al. (openslr/librispeech_asr)",
+        "url": "https://huggingface.co/datasets/openslr/librispeech_asr",
+        "split": "test.clean"
+      },
+      "turns": [
+        {
+          "turn_id": "real_libri_5f6a5eab6272de2ee540_1",
+          "speaker_id": "260",
+          "speaker_name": "LibriSpeech 260",
+          "start_ms": 0,
+          "end_ms": 3070,
+          "text": "The horizon seems extremely distant",
+          "text_status": "verified"
+        }
+      ],
+      "visual_aid": null
+    },
+    {
+      "id": "real_libri_ea47ecfde3a7d169a8cf",
+      "title": "LibriSpeech · I am from the cutter lying off the coast",
+      "pack_id": "real_librispeech_core",
+      "level": "core",
+      "asset_ref": "real/librispeech/real_libri_ea47ecfde3a7d169a8cf.flac",
+      "start_ms": 0,
+      "end_ms": 2095,
+      "created_at": "2026-12-09T02:35:40.783688+00:00",
+      "source_rights": {
+        "is_demo": false,
+        "corpus": "LibriSpeech ASR",
+        "license": "CC-BY-4.0",
+        "attribution": "Vassil Panayotov et al. (openslr/librispeech_asr)",
+        "url": "https://huggingface.co/datasets/openslr/librispeech_asr",
+        "split": "test.other"
+      },
+      "turns": [
+        {
+          "turn_id": "real_libri_ea47ecfde3a7d169a8cf_1",
+          "speaker_id": "7902",
+          "speaker_name": "LibriSpeech 7902",
+          "start_ms": 0,
+          "end_ms": 2095,
+          "text": "I am from the cutter lying off the coast",
+          "text_status": "verified"
+        }
+      ],
+      "visual_aid": null
+    },
+    {
+      "id": "real_libri_4ada06f0d55004d27d35",
+      "title": "LibriSpeech · Then I took up a great stone from among the trees and coming up t",
+      "pack_id": "real_librispeech_core",
+      "level": "core",
+      "asset_ref": "real/librispeech/real_libri_4ada06f0d55004d27d35.flac",
+      "start_ms": 0,
+      "end_ms": 10730,
+      "created_at": "2026-12-09T02:35:40.784766+00:00",
+      "source_rights": {
+        "is_demo": false,
+        "corpus": "LibriSpeech ASR",
+        "license": "CC-BY-4.0",
+        "attribution": "Vassil Panayotov et al. (openslr/librispeech_asr)",
+        "url": "https://huggingface.co/datasets/openslr/librispeech_asr",
+        "split": "test.other"
+      },
+      "turns": [
+        {
+          "turn_id": "real_libri_4ada06f0d55004d27d35_1",
+          "speaker_id": "7018",
+          "speaker_name": "LibriSpeech 7018",
+          "start_ms": 0,
+          "end_ms": 10730,
+          "text": "Then I took up a great stone from among the trees and coming up to him smote him therewith on the head with all my might and crushed in his skull as he lay dead drunk",
+          "text_status": "verified"
+        }
+      ],
+      "visual_aid": null
+    },
+    {
+      "id": "real_ami_EN2002a_ihm",
+      "title": "AMI EN2002a · ihm",
+      "pack_id": "real_ami_meeting",
+      "level": "advanced",
+      "asset_ref": "real/ami/EN2002a_ihm.wav",
+      "start_ms": 0,
+      "end_ms": 35030,
+      "created_at": "2026-12-09T02:48:01.922377+00:00",
+      "source_rights": {
+        "is_demo": false,
+        "corpus": "AMI Meeting Corpus",
+        "license": "CC-BY-4.0",
+        "attribution": "University of Edinburgh / AMI Consortium (edinburghcstr/ami)",
+        "url": "https://huggingface.co/datasets/edinburghcstr/ami"
+      },
+      "turns": [
+        {
+          "turn_id": "turn_001",
+          "speaker_id": "MEE073",
+          "speaker_name": "MEE073",
+          "start_ms": 0,
+          "end_ms": 990,
+          "text": "Actually",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_002",
+          "speaker_id": "FEO072",
+          "speaker_name": "FEO072",
+          "start_ms": 180,
+          "end_ms": 2590,
+          "text": "It'd nice to have it inconnec interconnected like",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_003",
+          "speaker_id": "MEE073",
+          "speaker_name": "MEE073",
+          "start_ms": 1910,
+          "end_ms": 4880,
+          "text": "Yeah but maybe tie that in with dialogue acts or something as well",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_004",
+          "speaker_id": "MEE073",
+          "speaker_name": "MEE073",
+          "start_ms": 4880,
+          "end_ms": 7540,
+          "text": "I mean speaker characterisation tied into I don't know",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_005",
+          "speaker_id": "MEE073",
+          "speaker_name": "MEE073",
+          "start_ms": 7540,
+          "end_ms": 9940,
+          "text": "Di just some way to sort of leverage that information",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_006",
+          "speaker_id": "MEE073",
+          "speaker_name": "MEE073",
+          "start_ms": 9940,
+          "end_ms": 14020,
+          "text": "Like we have it we're doing it but what how does it help the browsing",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_007",
+          "speaker_id": "MEE073",
+          "speaker_name": "MEE073",
+          "start_ms": 14020,
+          "end_ms": 16440,
+          "text": "Or what can it give us in the browsing",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_008",
+          "speaker_id": "FEO072",
+          "speaker_name": "FEO072",
+          "start_ms": 15160,
+          "end_ms": 17100,
+          "text": "Or you mean the the speaker characterisation",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_009",
+          "speaker_id": "MEE073",
+          "speaker_name": "MEE073",
+          "start_ms": 16440,
+          "end_ms": 17780,
+          "text": "Yeah",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_010",
+          "speaker_id": "FEO072",
+          "speaker_name": "FEO072",
+          "start_ms": 17100,
+          "end_ms": 18310,
+          "text": "Oh well yeah I mean",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_011",
+          "speaker_id": "MEE073",
+          "speaker_name": "MEE073",
+          "start_ms": 17780,
+          "end_ms": 18040,
+          "text": "Yeah",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_012",
+          "speaker_id": "FEO072",
+          "speaker_name": "FEO072",
+          "start_ms": 19930,
+          "end_ms": 20940,
+          "text": "I don't know about that",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_013",
+          "speaker_id": "FEO072",
+          "speaker_name": "FEO072",
+          "start_ms": 20940,
+          "end_ms": 23620,
+          "text": "I mean it's the speaker characterisation is a bit like you said",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_014",
+          "speaker_id": "FEO072",
+          "speaker_name": "FEO072",
+          "start_ms": 23620,
+          "end_ms": 25860,
+          "text": "I mean it's like a nice thing",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_015",
+          "speaker_id": "MEE073",
+          "speaker_name": "MEE073",
+          "start_ms": 24520,
+          "end_ms": 24720,
+          "text": "Hmm",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_016",
+          "speaker_id": "FEO072",
+          "speaker_name": "FEO072",
+          "start_ms": 25860,
+          "end_ms": 30920,
+          "text": "We don't we're not actually sure what the user wants with it but it's interesting so why not give it to him",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_017",
+          "speaker_id": "MEE071",
+          "speaker_name": "MEE071",
+          "start_ms": 31290,
+          "end_ms": 31760,
+          "text": "Yeah yeah",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_018",
+          "speaker_id": "MEE073",
+          "speaker_name": "MEE073",
+          "start_ms": 31850,
+          "end_ms": 32090,
+          "text": "Right",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_019",
+          "speaker_id": "FEO070",
+          "speaker_name": "FEO070",
+          "start_ms": 32420,
+          "end_ms": 32780,
+          "text": "Yeah well",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_020",
+          "speaker_id": "FEO072",
+          "speaker_name": "FEO072",
+          "start_ms": 32630,
+          "end_ms": 33680,
+          "text": "I I think we should do it",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_021",
+          "speaker_id": "FEO072",
+          "speaker_name": "FEO072",
+          "start_ms": 33680,
+          "end_ms": 34100,
+          "text": "I mean",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_022",
+          "speaker_id": "FEO070",
+          "speaker_name": "FEO070",
+          "start_ms": 33930,
+          "end_ms": 35030,
+          "text": "Yeah",
+          "text_status": "verified"
+        }
+      ],
+      "visual_aid": null
+    },
+    {
+      "id": "real_ami_EN2002a_sdm_holdout_warmup",
+      "title": "AMI EN2002a · sdm_holdout · 热身",
+      "pack_id": "real_ami_meeting",
+      "level": "advanced",
+      "asset_ref": "real/ami/EN2002a_sdm_warmup.wav",
+      "start_ms": 0,
+      "end_ms": 8680,
+      "created_at": "2026-12-09T02:48:01.923965+00:00",
+      "source_rights": {
+        "is_demo": false,
+        "corpus": "AMI Meeting Corpus",
+        "license": "CC-BY-4.0",
+        "attribution": "University of Edinburgh / AMI Consortium (edinburghcstr/ami)",
+        "url": "https://huggingface.co/datasets/edinburghcstr/ami"
+      },
+      "turns": [
+        {
+          "turn_id": "turn_001",
+          "speaker_id": "FEO072",
+          "speaker_name": "FEO072",
+          "start_ms": 0,
+          "end_ms": 2750,
+          "text": "Two or three maybe but yeah",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_002",
+          "speaker_id": "FEO072",
+          "speaker_name": "FEO072",
+          "start_ms": 2750,
+          "end_ms": 6960,
+          "text": "But yeah it depends I mean I I really wanna put the summary in somewhere you know",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_003",
+          "speaker_id": "FEO072",
+          "speaker_name": "FEO072",
+          "start_ms": 6960,
+          "end_ms": 8680,
+          "text": "And the summary for example is typical",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_004",
+          "speaker_id": "MEE073",
+          "speaker_name": "MEE073",
+          "start_ms": 7180,
+          "end_ms": 7330,
+          "text": "Hmm",
+          "text_status": "verified"
+        }
+      ],
+      "visual_aid": null
+    },
+    {
+      "id": "real_ami_EN2002a_sdm_holdout",
+      "title": "AMI EN2002a · sdm_holdout",
+      "pack_id": "real_ami_meeting",
+      "level": "advanced",
+      "asset_ref": "real/ami/EN2002a_sdm_holdout.wav",
+      "start_ms": 0,
+      "end_ms": 15120,
+      "created_at": "2026-12-09T02:48:01.927008+00:00",
+      "source_rights": {
+        "is_demo": false,
+        "corpus": "AMI Meeting Corpus",
+        "license": "CC-BY-4.0",
+        "attribution": "University of Edinburgh / AMI Consortium (edinburghcstr/ami)",
+        "url": "https://huggingface.co/datasets/edinburghcstr/ami"
+      },
+      "turns": [
+        {
+          "turn_id": "turn_001",
+          "speaker_id": "FEO072",
+          "speaker_name": "FEO072",
+          "start_ms": 0,
+          "end_ms": 2750,
+          "text": "Two or three maybe but yeah",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_002",
+          "speaker_id": "FEO072",
+          "speaker_name": "FEO072",
+          "start_ms": 2750,
+          "end_ms": 6960,
+          "text": "But yeah it depends I mean I I really wanna put the summary in somewhere you know",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_003",
+          "speaker_id": "FEO072",
+          "speaker_name": "FEO072",
+          "start_ms": 6960,
+          "end_ms": 8680,
+          "text": "And the summary for example is typical",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_004",
+          "speaker_id": "MEE073",
+          "speaker_name": "MEE073",
+          "start_ms": 7180,
+          "end_ms": 7330,
+          "text": "Hmm",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_005",
+          "speaker_id": "FEO072",
+          "speaker_name": "FEO072",
+          "start_ms": 8680,
+          "end_ms": 13820,
+          "text": "You open the window you read through it you might click on you know close it again straight away",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_006",
+          "speaker_id": "MEE071",
+          "speaker_name": "MEE071",
+          "start_ms": 13500,
+          "end_ms": 14460,
+          "text": "Yeah",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_007",
+          "speaker_id": "FEO072",
+          "speaker_name": "FEO072",
+          "start_ms": 13820,
+          "end_ms": 15120,
+          "text": "But it'd be good to have it there",
+          "text_status": "verified"
+        },
+        {
+          "turn_id": "turn_008",
+          "speaker_id": "MEE073",
+          "speaker_name": "MEE073",
+          "start_ms": 13870,
+          "end_ms": 14560,
+          "text": "Yeah true",
+          "text_status": "verified"
+        }
+      ],
+      "visual_aid": null
+    }
+  ],
+  "listening_points": [
+    {
+      "id": "l0_action_words",
+      "skill_line": "语流识别",
+      "target": "动词短语与动作",
+      "description": "听句首动词和末尾对象，区分四个高频动作。",
+      "created_at": "2026-12-09T01:31:55.305073+00:00",
+      "examples": [
+        {
+          "clip_id": "l0_primary",
+          "label": "动词短语与动作",
+          "note": "听句首动词和末尾对象，区分四个高频动作。",
+          "evidence_spans": [
+            {
+              "turn_id": "l0_primary-1",
+              "speaker_id": "alice",
+              "start_ms": 0,
+              "end_ms": 1683,
+              "quote": "Sit down, please."
+            },
+            {
+              "turn_id": "l0_primary-2",
+              "speaker_id": "alice",
+              "start_ms": 2033,
+              "end_ms": 3179,
+              "quote": "Stand up quickly."
+            },
+            {
+              "turn_id": "l0_primary-3",
+              "speaker_id": "alice",
+              "start_ms": 3529,
+              "end_ms": 4353,
+              "quote": "Open the window."
+            },
+            {
+              "turn_id": "l0_primary-4",
+              "speaker_id": "alice",
+              "start_ms": 4703,
+              "end_ms": 5533,
+              "quote": "Close the door."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l0_new_voice",
+      "skill_line": "跨口音与声场适应",
+      "target": "换声线后识别动作",
+      "description": "换成较低声线后仍能识别相同的动作短语。",
+      "created_at": "2026-12-09T01:31:55.305073+00:00",
+      "examples": [
+        {
+          "clip_id": "l0_holdout",
+          "label": "换声线后识别动作",
+          "note": "换成较低声线后仍能识别相同的动作短语。",
+          "evidence_spans": [
+            {
+              "turn_id": "l0_holdout-1",
+              "speaker_id": "ben",
+              "start_ms": 0,
+              "end_ms": 830,
+              "quote": "Close the door."
+            },
+            {
+              "turn_id": "l0_holdout-2",
+              "speaker_id": "ben",
+              "start_ms": 1180,
+              "end_ms": 2326,
+              "quote": "Stand up quickly."
+            },
+            {
+              "turn_id": "l0_holdout-3",
+              "speaker_id": "ben",
+              "start_ms": 2676,
+              "end_ms": 4359,
+              "quote": "Sit down, please."
+            },
+            {
+              "turn_id": "l0_holdout-4",
+              "speaker_id": "ben",
+              "start_ms": 4709,
+              "end_ms": 5533,
+              "quote": "Open the window."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adv_meeting_repair",
+      "skill_line": "语用与互动修复",
+      "target": "抢话、委婉反对与澄清",
+      "description": "识别缓和表达和澄清问题，区分建议与承诺。",
+      "created_at": "2026-12-09T01:31:55.305745+00:00",
+      "examples": [
+        {
+          "clip_id": "adv_meeting_3m",
+          "label": "抢话、委婉反对与澄清",
+          "note": "识别缓和表达和澄清问题，区分建议与承诺。",
+          "evidence_spans": [
+            {
+              "turn_id": "adv_meeting_3m-3",
+              "speaker_id": "claire",
+              "start_ms": 16869,
+              "end_ms": 23846,
+              "quote": "I see your point, though I'm slightly hesitant to sign off before we see how the latest mobile build holds up on older phones."
+            },
+            {
+              "turn_id": "adv_meeting_3m-4",
+              "speaker_id": "ben",
+              "start_ms": 23196,
+              "end_ms": 31580,
+              "quote": "Can I jump in? The last test passed on my phone. Is the older phone test really enough to change our date?"
+            },
+            {
+              "turn_id": "adv_meeting_3m-11",
+              "speaker_id": "alice",
+              "start_ms": 76961,
+              "end_ms": 84122,
+              "quote": "Tuesday works if we keep the fix small. When you say freeze the build, do you mean the web build too?"
+            },
+            {
+              "turn_id": "adv_meeting_3m-12",
+              "speaker_id": "ben",
+              "start_ms": 84472,
+              "end_ms": 92087,
+              "quote": "No. Freeze the mobile build only. The web build can keep moving because it doesn't share that code."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adv_phone_transfer",
+      "skill_line": "跨口音与声场适应",
+      "target": "电话声场下的行动承诺",
+      "description": "跟住电话中变更的时间、责任人和条件。",
+      "created_at": "2026-12-09T01:31:55.305745+00:00",
+      "examples": [
+        {
+          "clip_id": "adv_holdout_call",
+          "label": "电话声场下的行动承诺",
+          "note": "跟住电话中变更的时间、责任人和条件。",
+          "evidence_spans": [
+            {
+              "turn_id": "adv_holdout_call-2",
+              "speaker_id": "david",
+              "start_ms": 5698,
+              "end_ms": 11043,
+              "quote": "Please hold the mobile build until the network test passes. The web build can go ahead."
+            },
+            {
+              "turn_id": "adv_holdout_call-3",
+              "speaker_id": "david",
+              "start_ms": 11393,
+              "end_ms": 18134,
+              "quote": "Maya will check the fix at three this afternoon. I'll send the customer notice at five if Maya gives the all clear."
+            },
+            {
+              "turn_id": "adv_holdout_call-4",
+              "speaker_id": "david",
+              "start_ms": 18484,
+              "end_ms": 23632,
+              "quote": "If the test fails, call me first so support can update the message before it goes out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adv_track_decisions",
+      "skill_line": "连续理解",
+      "target": "跟踪立场和决定",
+      "description": "把最初主张、后来出现的数据和最终决定串起来。",
+      "created_at": "2026-12-09T01:31:55.305745+00:00",
+      "examples": [
+        {
+          "clip_id": "adv_meeting_3m",
+          "label": "跟踪立场和决定",
+          "note": "把最初主张、后来出现的数据和最终决定串起来。",
+          "evidence_spans": [
+            {
+              "turn_id": "adv_meeting_3m-2",
+              "speaker_id": "ben",
+              "start_ms": 8009,
+              "end_ms": 16519,
+              "quote": "I still think we should launch on Friday. The support team has people ready, and our customers already expect an update."
+            },
+            {
+              "turn_id": "adv_meeting_3m-6",
+              "speaker_id": "claire",
+              "start_ms": 38576,
+              "end_ms": 44748,
+              "quote": "The old build was at one percent. The new build hit six percent on older phones using a slow connection."
+            },
+            {
+              "turn_id": "adv_meeting_3m-10",
+              "speaker_id": "ben",
+              "start_ms": 68068,
+              "end_ms": 76611,
+              "quote": "All right. With that crash rate, I take back what I said. Let's move the launch from Friday to Tuesday."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core_cafe_voice",
+      "skill_line": "跨口音与声场适应",
+      "target": "咖啡馆场景弱读",
+      "description": "在较亮声线和轻混响中识别同类短语。",
+      "created_at": "2026-12-09T01:31:55.305745+00:00",
+      "examples": [
+        {
+          "clip_id": "core_holdout",
+          "label": "咖啡馆场景弱读",
+          "note": "在较亮声线和轻混响中识别同类短语。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_holdout-2",
+              "speaker_id": "claire",
+              "start_ms": 3303,
+              "end_ms": 4885,
+              "quote": "I couldn't hear the name over the music."
+            },
+            {
+              "turn_id": "core_holdout-3",
+              "speaker_id": "claire",
+              "start_ms": 5235,
+              "end_ms": 6769,
+              "quote": "I'm gonna leave a note before I go."
+            },
+            {
+              "turn_id": "core_holdout-4",
+              "speaker_id": "claire",
+              "start_ms": 7119,
+              "end_ms": 8714,
+              "quote": "Did you save a copy of the receipt?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core_context",
+      "skill_line": "连续理解",
+      "target": "用上下文补全语义",
+      "description": "跟住能力、计划和核对信息三个话题。",
+      "created_at": "2026-12-09T01:31:55.305745+00:00",
+      "examples": [
+        {
+          "clip_id": "core_primary",
+          "label": "用上下文补全语义",
+          "note": "跟住能力、计划和核对信息三个话题。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_primary-1",
+              "speaker_id": "alice",
+              "start_ms": 0,
+              "end_ms": 4721,
+              "quote": "I could finish the draft by noon, actually I couldn't reach the client."
+            },
+            {
+              "turn_id": "core_primary-2",
+              "speaker_id": "ben",
+              "start_ms": 5071,
+              "end_ms": 9928,
+              "quote": "Are you gonna send the notes today, or are we going to review them tomorrow?"
+            },
+            {
+              "turn_id": "core_primary-3",
+              "speaker_id": "alice",
+              "start_ms": 10278,
+              "end_ms": 12854,
+              "quote": "Did you check the server logs before you left?"
+            },
+            {
+              "turn_id": "core_primary-4",
+              "speaker_id": "ben",
+              "start_ms": 13204,
+              "end_ms": 16742,
+              "quote": "I checked them before lunch. The server looks fine now."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core_reductions",
+      "skill_line": "语流识别",
+      "target": "弱读、缩约与连读",
+      "description": "辨别情态动词的肯否、going to 的缩约和 did you 的连接。",
+      "created_at": "2026-12-09T01:31:55.305745+00:00",
+      "examples": [
+        {
+          "clip_id": "core_primary",
+          "label": "弱读、缩约与连读",
+          "note": "辨别情态动词的肯否、going to 的缩约和 did you 的连接。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_primary-1",
+              "speaker_id": "alice",
+              "start_ms": 0,
+              "end_ms": 4721,
+              "quote": "I could finish the draft by noon, actually I couldn't reach the client."
+            },
+            {
+              "turn_id": "core_primary-2",
+              "speaker_id": "ben",
+              "start_ms": 5071,
+              "end_ms": 9928,
+              "quote": "Are you gonna send the notes today, or are we going to review them tomorrow?"
+            },
+            {
+              "turn_id": "core_primary-3",
+              "speaker_id": "alice",
+              "start_ms": 10278,
+              "end_ms": 12854,
+              "quote": "Did you check the server logs before you left?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "real_librispeech_core_skill_0",
+      "skill_line": "语流识别",
+      "target": "语流识别",
+      "description": "从真人原声辨听文本、衔接与声场变化。",
+      "created_at": "2026-12-09T02:35:40.784766+00:00",
+      "examples": [
+        {
+          "clip_id": "real_libri_747815d672140936e580",
+          "label": "语流识别",
+          "note": "从真人原声辨听文本、衔接与声场变化。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_747815d672140936e580_1",
+              "speaker_id": "1995",
+              "start_ms": 0,
+              "end_ms": 2455,
+              "quote": "Been looking up tooms county"
+            }
+          ]
+        },
+        {
+          "clip_id": "real_libri_fc77374eb62e247436e4",
+          "label": "语流识别",
+          "note": "从真人原声辨听文本、衔接与声场变化。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_fc77374eb62e247436e4_1",
+              "speaker_id": "2094",
+              "start_ms": 0,
+              "end_ms": 2385,
+              "quote": "I didn't preach without direction"
+            }
+          ]
+        },
+        {
+          "clip_id": "real_libri_5f6a5eab6272de2ee540",
+          "label": "语流识别",
+          "note": "从真人原声辨听文本、衔接与声场变化。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_5f6a5eab6272de2ee540_1",
+              "speaker_id": "260",
+              "start_ms": 0,
+              "end_ms": 3070,
+              "quote": "The horizon seems extremely distant"
+            }
+          ]
+        },
+        {
+          "clip_id": "real_libri_ea47ecfde3a7d169a8cf",
+          "label": "语流识别",
+          "note": "从真人原声辨听文本、衔接与声场变化。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_ea47ecfde3a7d169a8cf_1",
+              "speaker_id": "7902",
+              "start_ms": 0,
+              "end_ms": 2095,
+              "quote": "I am from the cutter lying off the coast"
+            }
+          ]
+        },
+        {
+          "clip_id": "real_libri_4ada06f0d55004d27d35",
+          "label": "语流识别",
+          "note": "从真人原声辨听文本、衔接与声场变化。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_4ada06f0d55004d27d35_1",
+              "speaker_id": "7018",
+              "start_ms": 0,
+              "end_ms": 10730,
+              "quote": "Then I took up a great stone from among the trees and coming up to him smote him therewith on the head with all my might and crushed in his skull as he lay dead drunk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "real_librispeech_core_skill_2",
+      "skill_line": "跨口音与声场适应",
+      "target": "跨口音与声场适应",
+      "description": "从真人原声辨听文本、衔接与声场变化。",
+      "created_at": "2026-12-09T02:35:40.784766+00:00",
+      "examples": [
+        {
+          "clip_id": "real_libri_747815d672140936e580",
+          "label": "跨口音与声场适应",
+          "note": "从真人原声辨听文本、衔接与声场变化。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_747815d672140936e580_1",
+              "speaker_id": "1995",
+              "start_ms": 0,
+              "end_ms": 2455,
+              "quote": "Been looking up tooms county"
+            }
+          ]
+        },
+        {
+          "clip_id": "real_libri_fc77374eb62e247436e4",
+          "label": "跨口音与声场适应",
+          "note": "从真人原声辨听文本、衔接与声场变化。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_fc77374eb62e247436e4_1",
+              "speaker_id": "2094",
+              "start_ms": 0,
+              "end_ms": 2385,
+              "quote": "I didn't preach without direction"
+            }
+          ]
+        },
+        {
+          "clip_id": "real_libri_5f6a5eab6272de2ee540",
+          "label": "跨口音与声场适应",
+          "note": "从真人原声辨听文本、衔接与声场变化。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_5f6a5eab6272de2ee540_1",
+              "speaker_id": "260",
+              "start_ms": 0,
+              "end_ms": 3070,
+              "quote": "The horizon seems extremely distant"
+            }
+          ]
+        },
+        {
+          "clip_id": "real_libri_ea47ecfde3a7d169a8cf",
+          "label": "跨口音与声场适应",
+          "note": "从真人原声辨听文本、衔接与声场变化。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_ea47ecfde3a7d169a8cf_1",
+              "speaker_id": "7902",
+              "start_ms": 0,
+              "end_ms": 2095,
+              "quote": "I am from the cutter lying off the coast"
+            }
+          ]
+        },
+        {
+          "clip_id": "real_libri_4ada06f0d55004d27d35",
+          "label": "跨口音与声场适应",
+          "note": "从真人原声辨听文本、衔接与声场变化。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_4ada06f0d55004d27d35_1",
+              "speaker_id": "7018",
+              "start_ms": 0,
+              "end_ms": 10730,
+              "quote": "Then I took up a great stone from among the trees and coming up to him smote him therewith on the head with all my might and crushed in his skull as he lay dead drunk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "real_ami_meeting_skill_1",
+      "skill_line": "连续理解",
+      "target": "连续理解",
+      "description": "从真人原声辨听文本、衔接与声场变化。",
+      "created_at": "2026-12-09T02:48:01.927008+00:00",
+      "examples": [
+        {
+          "clip_id": "real_ami_EN2002a_ihm",
+          "label": "连续理解",
+          "note": "从真人原声辨听文本、衔接与声场变化。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "MEE073",
+              "start_ms": 0,
+              "end_ms": 990,
+              "quote": "Actually"
+            },
+            {
+              "turn_id": "turn_002",
+              "speaker_id": "FEO072",
+              "start_ms": 180,
+              "end_ms": 2590,
+              "quote": "It'd nice to have it inconnec interconnected like"
+            },
+            {
+              "turn_id": "turn_003",
+              "speaker_id": "MEE073",
+              "start_ms": 1910,
+              "end_ms": 4880,
+              "quote": "Yeah but maybe tie that in with dialogue acts or something as well"
+            },
+            {
+              "turn_id": "turn_004",
+              "speaker_id": "MEE073",
+              "start_ms": 4880,
+              "end_ms": 7540,
+              "quote": "I mean speaker characterisation tied into I don't know"
+            },
+            {
+              "turn_id": "turn_005",
+              "speaker_id": "MEE073",
+              "start_ms": 7540,
+              "end_ms": 9940,
+              "quote": "Di just some way to sort of leverage that information"
+            },
+            {
+              "turn_id": "turn_006",
+              "speaker_id": "MEE073",
+              "start_ms": 9940,
+              "end_ms": 14020,
+              "quote": "Like we have it we're doing it but what how does it help the browsing"
+            },
+            {
+              "turn_id": "turn_007",
+              "speaker_id": "MEE073",
+              "start_ms": 14020,
+              "end_ms": 16440,
+              "quote": "Or what can it give us in the browsing"
+            },
+            {
+              "turn_id": "turn_008",
+              "speaker_id": "FEO072",
+              "start_ms": 15160,
+              "end_ms": 17100,
+              "quote": "Or you mean the the speaker characterisation"
+            },
+            {
+              "turn_id": "turn_009",
+              "speaker_id": "MEE073",
+              "start_ms": 16440,
+              "end_ms": 17780,
+              "quote": "Yeah"
+            },
+            {
+              "turn_id": "turn_010",
+              "speaker_id": "FEO072",
+              "start_ms": 17100,
+              "end_ms": 18310,
+              "quote": "Oh well yeah I mean"
+            },
+            {
+              "turn_id": "turn_011",
+              "speaker_id": "MEE073",
+              "start_ms": 17780,
+              "end_ms": 18040,
+              "quote": "Yeah"
+            },
+            {
+              "turn_id": "turn_012",
+              "speaker_id": "FEO072",
+              "start_ms": 19930,
+              "end_ms": 20940,
+              "quote": "I don't know about that"
+            },
+            {
+              "turn_id": "turn_013",
+              "speaker_id": "FEO072",
+              "start_ms": 20940,
+              "end_ms": 23620,
+              "quote": "I mean it's the speaker characterisation is a bit like you said"
+            },
+            {
+              "turn_id": "turn_014",
+              "speaker_id": "FEO072",
+              "start_ms": 23620,
+              "end_ms": 25860,
+              "quote": "I mean it's like a nice thing"
+            },
+            {
+              "turn_id": "turn_015",
+              "speaker_id": "MEE073",
+              "start_ms": 24520,
+              "end_ms": 24720,
+              "quote": "Hmm"
+            },
+            {
+              "turn_id": "turn_016",
+              "speaker_id": "FEO072",
+              "start_ms": 25860,
+              "end_ms": 30920,
+              "quote": "We don't we're not actually sure what the user wants with it but it's interesting so why not give it to him"
+            },
+            {
+              "turn_id": "turn_017",
+              "speaker_id": "MEE071",
+              "start_ms": 31290,
+              "end_ms": 31760,
+              "quote": "Yeah yeah"
+            },
+            {
+              "turn_id": "turn_018",
+              "speaker_id": "MEE073",
+              "start_ms": 31850,
+              "end_ms": 32090,
+              "quote": "Right"
+            },
+            {
+              "turn_id": "turn_019",
+              "speaker_id": "FEO070",
+              "start_ms": 32420,
+              "end_ms": 32780,
+              "quote": "Yeah well"
+            },
+            {
+              "turn_id": "turn_020",
+              "speaker_id": "FEO072",
+              "start_ms": 32630,
+              "end_ms": 33680,
+              "quote": "I I think we should do it"
+            },
+            {
+              "turn_id": "turn_021",
+              "speaker_id": "FEO072",
+              "start_ms": 33680,
+              "end_ms": 34100,
+              "quote": "I mean"
+            },
+            {
+              "turn_id": "turn_022",
+              "speaker_id": "FEO070",
+              "start_ms": 33930,
+              "end_ms": 35030,
+              "quote": "Yeah"
+            }
+          ]
+        },
+        {
+          "clip_id": "real_ami_EN2002a_sdm_holdout_warmup",
+          "label": "连续理解",
+          "note": "从真人原声辨听文本、衔接与声场变化。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "FEO072",
+              "start_ms": 0,
+              "end_ms": 2750,
+              "quote": "Two or three maybe but yeah"
+            },
+            {
+              "turn_id": "turn_002",
+              "speaker_id": "FEO072",
+              "start_ms": 2750,
+              "end_ms": 6960,
+              "quote": "But yeah it depends I mean I I really wanna put the summary in somewhere you know"
+            },
+            {
+              "turn_id": "turn_003",
+              "speaker_id": "FEO072",
+              "start_ms": 6960,
+              "end_ms": 8680,
+              "quote": "And the summary for example is typical"
+            },
+            {
+              "turn_id": "turn_004",
+              "speaker_id": "MEE073",
+              "start_ms": 7180,
+              "end_ms": 7330,
+              "quote": "Hmm"
+            }
+          ]
+        },
+        {
+          "clip_id": "real_ami_EN2002a_sdm_holdout",
+          "label": "连续理解",
+          "note": "从真人原声辨听文本、衔接与声场变化。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "FEO072",
+              "start_ms": 0,
+              "end_ms": 2750,
+              "quote": "Two or three maybe but yeah"
+            },
+            {
+              "turn_id": "turn_002",
+              "speaker_id": "FEO072",
+              "start_ms": 2750,
+              "end_ms": 6960,
+              "quote": "But yeah it depends I mean I I really wanna put the summary in somewhere you know"
+            },
+            {
+              "turn_id": "turn_003",
+              "speaker_id": "FEO072",
+              "start_ms": 6960,
+              "end_ms": 8680,
+              "quote": "And the summary for example is typical"
+            },
+            {
+              "turn_id": "turn_004",
+              "speaker_id": "MEE073",
+              "start_ms": 7180,
+              "end_ms": 7330,
+              "quote": "Hmm"
+            },
+            {
+              "turn_id": "turn_005",
+              "speaker_id": "FEO072",
+              "start_ms": 8680,
+              "end_ms": 13820,
+              "quote": "You open the window you read through it you might click on you know close it again straight away"
+            },
+            {
+              "turn_id": "turn_006",
+              "speaker_id": "MEE071",
+              "start_ms": 13500,
+              "end_ms": 14460,
+              "quote": "Yeah"
+            },
+            {
+              "turn_id": "turn_007",
+              "speaker_id": "FEO072",
+              "start_ms": 13820,
+              "end_ms": 15120,
+              "quote": "But it'd be good to have it there"
+            },
+            {
+              "turn_id": "turn_008",
+              "speaker_id": "MEE073",
+              "start_ms": 13870,
+              "end_ms": 14560,
+              "quote": "Yeah true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "real_ami_meeting_skill_2",
+      "skill_line": "跨口音与声场适应",
+      "target": "跨口音与声场适应",
+      "description": "从真人原声辨听文本、衔接与声场变化。",
+      "created_at": "2026-12-09T02:48:01.927008+00:00",
+      "examples": [
+        {
+          "clip_id": "real_ami_EN2002a_ihm",
+          "label": "跨口音与声场适应",
+          "note": "从真人原声辨听文本、衔接与声场变化。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "MEE073",
+              "start_ms": 0,
+              "end_ms": 990,
+              "quote": "Actually"
+            },
+            {
+              "turn_id": "turn_002",
+              "speaker_id": "FEO072",
+              "start_ms": 180,
+              "end_ms": 2590,
+              "quote": "It'd nice to have it inconnec interconnected like"
+            },
+            {
+              "turn_id": "turn_003",
+              "speaker_id": "MEE073",
+              "start_ms": 1910,
+              "end_ms": 4880,
+              "quote": "Yeah but maybe tie that in with dialogue acts or something as well"
+            },
+            {
+              "turn_id": "turn_004",
+              "speaker_id": "MEE073",
+              "start_ms": 4880,
+              "end_ms": 7540,
+              "quote": "I mean speaker characterisation tied into I don't know"
+            },
+            {
+              "turn_id": "turn_005",
+              "speaker_id": "MEE073",
+              "start_ms": 7540,
+              "end_ms": 9940,
+              "quote": "Di just some way to sort of leverage that information"
+            },
+            {
+              "turn_id": "turn_006",
+              "speaker_id": "MEE073",
+              "start_ms": 9940,
+              "end_ms": 14020,
+              "quote": "Like we have it we're doing it but what how does it help the browsing"
+            },
+            {
+              "turn_id": "turn_007",
+              "speaker_id": "MEE073",
+              "start_ms": 14020,
+              "end_ms": 16440,
+              "quote": "Or what can it give us in the browsing"
+            },
+            {
+              "turn_id": "turn_008",
+              "speaker_id": "FEO072",
+              "start_ms": 15160,
+              "end_ms": 17100,
+              "quote": "Or you mean the the speaker characterisation"
+            },
+            {
+              "turn_id": "turn_009",
+              "speaker_id": "MEE073",
+              "start_ms": 16440,
+              "end_ms": 17780,
+              "quote": "Yeah"
+            },
+            {
+              "turn_id": "turn_010",
+              "speaker_id": "FEO072",
+              "start_ms": 17100,
+              "end_ms": 18310,
+              "quote": "Oh well yeah I mean"
+            },
+            {
+              "turn_id": "turn_011",
+              "speaker_id": "MEE073",
+              "start_ms": 17780,
+              "end_ms": 18040,
+              "quote": "Yeah"
+            },
+            {
+              "turn_id": "turn_012",
+              "speaker_id": "FEO072",
+              "start_ms": 19930,
+              "end_ms": 20940,
+              "quote": "I don't know about that"
+            },
+            {
+              "turn_id": "turn_013",
+              "speaker_id": "FEO072",
+              "start_ms": 20940,
+              "end_ms": 23620,
+              "quote": "I mean it's the speaker characterisation is a bit like you said"
+            },
+            {
+              "turn_id": "turn_014",
+              "speaker_id": "FEO072",
+              "start_ms": 23620,
+              "end_ms": 25860,
+              "quote": "I mean it's like a nice thing"
+            },
+            {
+              "turn_id": "turn_015",
+              "speaker_id": "MEE073",
+              "start_ms": 24520,
+              "end_ms": 24720,
+              "quote": "Hmm"
+            },
+            {
+              "turn_id": "turn_016",
+              "speaker_id": "FEO072",
+              "start_ms": 25860,
+              "end_ms": 30920,
+              "quote": "We don't we're not actually sure what the user wants with it but it's interesting so why not give it to him"
+            },
+            {
+              "turn_id": "turn_017",
+              "speaker_id": "MEE071",
+              "start_ms": 31290,
+              "end_ms": 31760,
+              "quote": "Yeah yeah"
+            },
+            {
+              "turn_id": "turn_018",
+              "speaker_id": "MEE073",
+              "start_ms": 31850,
+              "end_ms": 32090,
+              "quote": "Right"
+            },
+            {
+              "turn_id": "turn_019",
+              "speaker_id": "FEO070",
+              "start_ms": 32420,
+              "end_ms": 32780,
+              "quote": "Yeah well"
+            },
+            {
+              "turn_id": "turn_020",
+              "speaker_id": "FEO072",
+              "start_ms": 32630,
+              "end_ms": 33680,
+              "quote": "I I think we should do it"
+            },
+            {
+              "turn_id": "turn_021",
+              "speaker_id": "FEO072",
+              "start_ms": 33680,
+              "end_ms": 34100,
+              "quote": "I mean"
+            },
+            {
+              "turn_id": "turn_022",
+              "speaker_id": "FEO070",
+              "start_ms": 33930,
+              "end_ms": 35030,
+              "quote": "Yeah"
+            }
+          ]
+        },
+        {
+          "clip_id": "real_ami_EN2002a_sdm_holdout_warmup",
+          "label": "跨口音与声场适应",
+          "note": "从真人原声辨听文本、衔接与声场变化。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "FEO072",
+              "start_ms": 0,
+              "end_ms": 2750,
+              "quote": "Two or three maybe but yeah"
+            },
+            {
+              "turn_id": "turn_002",
+              "speaker_id": "FEO072",
+              "start_ms": 2750,
+              "end_ms": 6960,
+              "quote": "But yeah it depends I mean I I really wanna put the summary in somewhere you know"
+            },
+            {
+              "turn_id": "turn_003",
+              "speaker_id": "FEO072",
+              "start_ms": 6960,
+              "end_ms": 8680,
+              "quote": "And the summary for example is typical"
+            },
+            {
+              "turn_id": "turn_004",
+              "speaker_id": "MEE073",
+              "start_ms": 7180,
+              "end_ms": 7330,
+              "quote": "Hmm"
+            }
+          ]
+        },
+        {
+          "clip_id": "real_ami_EN2002a_sdm_holdout",
+          "label": "跨口音与声场适应",
+          "note": "从真人原声辨听文本、衔接与声场变化。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "FEO072",
+              "start_ms": 0,
+              "end_ms": 2750,
+              "quote": "Two or three maybe but yeah"
+            },
+            {
+              "turn_id": "turn_002",
+              "speaker_id": "FEO072",
+              "start_ms": 2750,
+              "end_ms": 6960,
+              "quote": "But yeah it depends I mean I I really wanna put the summary in somewhere you know"
+            },
+            {
+              "turn_id": "turn_003",
+              "speaker_id": "FEO072",
+              "start_ms": 6960,
+              "end_ms": 8680,
+              "quote": "And the summary for example is typical"
+            },
+            {
+              "turn_id": "turn_004",
+              "speaker_id": "MEE073",
+              "start_ms": 7180,
+              "end_ms": 7330,
+              "quote": "Hmm"
+            },
+            {
+              "turn_id": "turn_005",
+              "speaker_id": "FEO072",
+              "start_ms": 8680,
+              "end_ms": 13820,
+              "quote": "You open the window you read through it you might click on you know close it again straight away"
+            },
+            {
+              "turn_id": "turn_006",
+              "speaker_id": "MEE071",
+              "start_ms": 13500,
+              "end_ms": 14460,
+              "quote": "Yeah"
+            },
+            {
+              "turn_id": "turn_007",
+              "speaker_id": "FEO072",
+              "start_ms": 13820,
+              "end_ms": 15120,
+              "quote": "But it'd be good to have it there"
+            },
+            {
+              "turn_id": "turn_008",
+              "speaker_id": "MEE073",
+              "start_ms": 13870,
+              "end_ms": 14560,
+              "quote": "Yeah true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "real_ami_meeting_skill_3",
+      "skill_line": "语用与互动修复",
+      "target": "语用与互动修复",
+      "description": "从真人原声辨听文本、衔接与声场变化。",
+      "created_at": "2026-12-09T02:48:01.927008+00:00",
+      "examples": [
+        {
+          "clip_id": "real_ami_EN2002a_ihm",
+          "label": "语用与互动修复",
+          "note": "从真人原声辨听文本、衔接与声场变化。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "MEE073",
+              "start_ms": 0,
+              "end_ms": 990,
+              "quote": "Actually"
+            },
+            {
+              "turn_id": "turn_002",
+              "speaker_id": "FEO072",
+              "start_ms": 180,
+              "end_ms": 2590,
+              "quote": "It'd nice to have it inconnec interconnected like"
+            },
+            {
+              "turn_id": "turn_003",
+              "speaker_id": "MEE073",
+              "start_ms": 1910,
+              "end_ms": 4880,
+              "quote": "Yeah but maybe tie that in with dialogue acts or something as well"
+            },
+            {
+              "turn_id": "turn_004",
+              "speaker_id": "MEE073",
+              "start_ms": 4880,
+              "end_ms": 7540,
+              "quote": "I mean speaker characterisation tied into I don't know"
+            },
+            {
+              "turn_id": "turn_005",
+              "speaker_id": "MEE073",
+              "start_ms": 7540,
+              "end_ms": 9940,
+              "quote": "Di just some way to sort of leverage that information"
+            },
+            {
+              "turn_id": "turn_006",
+              "speaker_id": "MEE073",
+              "start_ms": 9940,
+              "end_ms": 14020,
+              "quote": "Like we have it we're doing it but what how does it help the browsing"
+            },
+            {
+              "turn_id": "turn_007",
+              "speaker_id": "MEE073",
+              "start_ms": 14020,
+              "end_ms": 16440,
+              "quote": "Or what can it give us in the browsing"
+            },
+            {
+              "turn_id": "turn_008",
+              "speaker_id": "FEO072",
+              "start_ms": 15160,
+              "end_ms": 17100,
+              "quote": "Or you mean the the speaker characterisation"
+            },
+            {
+              "turn_id": "turn_009",
+              "speaker_id": "MEE073",
+              "start_ms": 16440,
+              "end_ms": 17780,
+              "quote": "Yeah"
+            },
+            {
+              "turn_id": "turn_010",
+              "speaker_id": "FEO072",
+              "start_ms": 17100,
+              "end_ms": 18310,
+              "quote": "Oh well yeah I mean"
+            },
+            {
+              "turn_id": "turn_011",
+              "speaker_id": "MEE073",
+              "start_ms": 17780,
+              "end_ms": 18040,
+              "quote": "Yeah"
+            },
+            {
+              "turn_id": "turn_012",
+              "speaker_id": "FEO072",
+              "start_ms": 19930,
+              "end_ms": 20940,
+              "quote": "I don't know about that"
+            },
+            {
+              "turn_id": "turn_013",
+              "speaker_id": "FEO072",
+              "start_ms": 20940,
+              "end_ms": 23620,
+              "quote": "I mean it's the speaker characterisation is a bit like you said"
+            },
+            {
+              "turn_id": "turn_014",
+              "speaker_id": "FEO072",
+              "start_ms": 23620,
+              "end_ms": 25860,
+              "quote": "I mean it's like a nice thing"
+            },
+            {
+              "turn_id": "turn_015",
+              "speaker_id": "MEE073",
+              "start_ms": 24520,
+              "end_ms": 24720,
+              "quote": "Hmm"
+            },
+            {
+              "turn_id": "turn_016",
+              "speaker_id": "FEO072",
+              "start_ms": 25860,
+              "end_ms": 30920,
+              "quote": "We don't we're not actually sure what the user wants with it but it's interesting so why not give it to him"
+            },
+            {
+              "turn_id": "turn_017",
+              "speaker_id": "MEE071",
+              "start_ms": 31290,
+              "end_ms": 31760,
+              "quote": "Yeah yeah"
+            },
+            {
+              "turn_id": "turn_018",
+              "speaker_id": "MEE073",
+              "start_ms": 31850,
+              "end_ms": 32090,
+              "quote": "Right"
+            },
+            {
+              "turn_id": "turn_019",
+              "speaker_id": "FEO070",
+              "start_ms": 32420,
+              "end_ms": 32780,
+              "quote": "Yeah well"
+            },
+            {
+              "turn_id": "turn_020",
+              "speaker_id": "FEO072",
+              "start_ms": 32630,
+              "end_ms": 33680,
+              "quote": "I I think we should do it"
+            },
+            {
+              "turn_id": "turn_021",
+              "speaker_id": "FEO072",
+              "start_ms": 33680,
+              "end_ms": 34100,
+              "quote": "I mean"
+            },
+            {
+              "turn_id": "turn_022",
+              "speaker_id": "FEO070",
+              "start_ms": 33930,
+              "end_ms": 35030,
+              "quote": "Yeah"
+            }
+          ]
+        },
+        {
+          "clip_id": "real_ami_EN2002a_sdm_holdout_warmup",
+          "label": "语用与互动修复",
+          "note": "从真人原声辨听文本、衔接与声场变化。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "FEO072",
+              "start_ms": 0,
+              "end_ms": 2750,
+              "quote": "Two or three maybe but yeah"
+            },
+            {
+              "turn_id": "turn_002",
+              "speaker_id": "FEO072",
+              "start_ms": 2750,
+              "end_ms": 6960,
+              "quote": "But yeah it depends I mean I I really wanna put the summary in somewhere you know"
+            },
+            {
+              "turn_id": "turn_003",
+              "speaker_id": "FEO072",
+              "start_ms": 6960,
+              "end_ms": 8680,
+              "quote": "And the summary for example is typical"
+            },
+            {
+              "turn_id": "turn_004",
+              "speaker_id": "MEE073",
+              "start_ms": 7180,
+              "end_ms": 7330,
+              "quote": "Hmm"
+            }
+          ]
+        },
+        {
+          "clip_id": "real_ami_EN2002a_sdm_holdout",
+          "label": "语用与互动修复",
+          "note": "从真人原声辨听文本、衔接与声场变化。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "FEO072",
+              "start_ms": 0,
+              "end_ms": 2750,
+              "quote": "Two or three maybe but yeah"
+            },
+            {
+              "turn_id": "turn_002",
+              "speaker_id": "FEO072",
+              "start_ms": 2750,
+              "end_ms": 6960,
+              "quote": "But yeah it depends I mean I I really wanna put the summary in somewhere you know"
+            },
+            {
+              "turn_id": "turn_003",
+              "speaker_id": "FEO072",
+              "start_ms": 6960,
+              "end_ms": 8680,
+              "quote": "And the summary for example is typical"
+            },
+            {
+              "turn_id": "turn_004",
+              "speaker_id": "MEE073",
+              "start_ms": 7180,
+              "end_ms": 7330,
+              "quote": "Hmm"
+            },
+            {
+              "turn_id": "turn_005",
+              "speaker_id": "FEO072",
+              "start_ms": 8680,
+              "end_ms": 13820,
+              "quote": "You open the window you read through it you might click on you know close it again straight away"
+            },
+            {
+              "turn_id": "turn_006",
+              "speaker_id": "MEE071",
+              "start_ms": 13500,
+              "end_ms": 14460,
+              "quote": "Yeah"
+            },
+            {
+              "turn_id": "turn_007",
+              "speaker_id": "FEO072",
+              "start_ms": 13820,
+              "end_ms": 15120,
+              "quote": "But it'd be good to have it there"
+            },
+            {
+              "turn_id": "turn_008",
+              "speaker_id": "MEE073",
+              "start_ms": 13870,
+              "end_ms": 14560,
+              "quote": "Yeah true"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "adv_holdout_call_holdout",
+      "version": 1,
+      "clip_id": "adv_holdout_call",
+      "stage_role": "holdout",
+      "speaker_group": "david",
+      "is_holdout_speaker": true,
+      "prompt": "听完电话更新，区分会议原计划和电话里的新安排。",
+      "response_type": "structured_multi_item",
+      "created_at": "2026-12-09T01:31:55.305745+00:00",
+      "point_ids": [
+        "adv_track_decisions",
+        "adv_meeting_repair",
+        "adv_phone_transfer"
+      ],
+      "items": [
+        {
+          "id": "phone_freeze",
+          "prompt": "要暂缓哪个构建？",
+          "answer": "mobile",
+          "options": [
+            {
+              "id": "mobile",
+              "label": "移动端"
+            },
+            {
+              "id": "web",
+              "label": "Web 端"
+            }
+          ],
+          "explanation": "电话里说 Web 可以继续。",
+          "evidence_spans": [
+            {
+              "turn_id": "adv_holdout_call-2",
+              "speaker_id": "david",
+              "start_ms": 5698,
+              "end_ms": 11043,
+              "quote": "Please hold the mobile build until the network test passes. The web build can go ahead."
+            }
+          ]
+        },
+        {
+          "id": "phone_fix",
+          "prompt": "谁在几点验证热修？",
+          "answer": "maya_three",
+          "options": [
+            {
+              "id": "maya_three",
+              "label": "Maya 下午 3 点"
+            },
+            {
+              "id": "claire_four",
+              "label": "Claire 下午 4 点"
+            }
+          ],
+          "explanation": "电话后来更新了验证人和时间。",
+          "evidence_spans": [
+            {
+              "turn_id": "adv_holdout_call-3",
+              "speaker_id": "david",
+              "start_ms": 11393,
+              "end_ms": 18134,
+              "quote": "Maya will check the fix at three this afternoon. I'll send the customer notice at five if Maya gives the all clear."
+            }
+          ]
+        },
+        {
+          "id": "phone_notice",
+          "prompt": "满足什么条件才发通知？",
+          "answer": "all_clear",
+          "options": [
+            {
+              "id": "all_clear",
+              "label": "Maya 确认通过"
+            },
+            {
+              "id": "anyway",
+              "label": "到点直接发送"
+            }
+          ],
+          "explanation": "David 说要等 Maya 确认通过，否则先打电话。",
+          "evidence_spans": [
+            {
+              "turn_id": "adv_holdout_call-3",
+              "speaker_id": "david",
+              "start_ms": 11393,
+              "end_ms": 18134,
+              "quote": "Maya will check the fix at three this afternoon. I'll send the customer notice at five if Maya gives the all clear."
+            },
+            {
+              "turn_id": "adv_holdout_call-4",
+              "speaker_id": "david",
+              "start_ms": 18484,
+              "end_ms": 23632,
+              "quote": "If the test fails, call me first so support can update the message before it goes out."
+            }
+          ]
+        },
+        {
+          "id": "phone_time",
+          "prompt": "如果通过，几点发通知？",
+          "answer": "five",
+          "options": [
+            {
+              "id": "five",
+              "label": "下午 5 点"
+            },
+            {
+              "id": "six",
+              "label": "下午 6 点"
+            }
+          ],
+          "explanation": "David 在电话里改为下午 5 点。",
+          "evidence_spans": [
+            {
+              "turn_id": "adv_holdout_call-3",
+              "speaker_id": "david",
+              "start_ms": 11393,
+              "end_ms": 18134,
+              "quote": "Maya will check the fix at three this afternoon. I'll send the customer notice at five if Maya gives the all clear."
+            }
+          ]
+        }
+      ],
+      "rubric": {
+        "pass_threshold": 1.0,
+        "items": [
+          {
+            "id": "phone_freeze",
+            "answer": "mobile",
+            "explanation": "电话里说 Web 可以继续。",
+            "evidence_spans": [
+              {
+                "turn_id": "adv_holdout_call-2",
+                "speaker_id": "david",
+                "start_ms": 5698,
+                "end_ms": 11043,
+                "quote": "Please hold the mobile build until the network test passes. The web build can go ahead."
+              }
+            ]
+          },
+          {
+            "id": "phone_fix",
+            "answer": "maya_three",
+            "explanation": "电话后来更新了验证人和时间。",
+            "evidence_spans": [
+              {
+                "turn_id": "adv_holdout_call-3",
+                "speaker_id": "david",
+                "start_ms": 11393,
+                "end_ms": 18134,
+                "quote": "Maya will check the fix at three this afternoon. I'll send the customer notice at five if Maya gives the all clear."
+              }
+            ]
+          },
+          {
+            "id": "phone_notice",
+            "answer": "all_clear",
+            "explanation": "David 说要等 Maya 确认通过，否则先打电话。",
+            "evidence_spans": [
+              {
+                "turn_id": "adv_holdout_call-3",
+                "speaker_id": "david",
+                "start_ms": 11393,
+                "end_ms": 18134,
+                "quote": "Maya will check the fix at three this afternoon. I'll send the customer notice at five if Maya gives the all clear."
+              },
+              {
+                "turn_id": "adv_holdout_call-4",
+                "speaker_id": "david",
+                "start_ms": 18484,
+                "end_ms": 23632,
+                "quote": "If the test fails, call me first so support can update the message before it goes out."
+              }
+            ]
+          },
+          {
+            "id": "phone_time",
+            "answer": "five",
+            "explanation": "David 在电话里改为下午 5 点。",
+            "evidence_spans": [
+              {
+                "turn_id": "adv_holdout_call-3",
+                "speaker_id": "david",
+                "start_ms": 11393,
+                "end_ms": 18134,
+                "quote": "Maya will check the fix at three this afternoon. I'll send the customer notice at five if Maya gives the all clear."
+              }
+            ]
+          }
+        ]
+      },
+      "playback_policy": {
+        "initial_speed": 1.0,
+        "captions_default": false,
+        "hints_default": false,
+        "require_full_first_play": true,
+        "markers_enabled": true,
+        "recovery_steps": [
+          "marker_review",
+          "semantic",
+          "acoustic",
+          "evidence_span",
+          "relisten_without_text"
+        ],
+        "window": {
+          "start_ms": 5698,
+          "end_ms": 23632
+        }
+      },
+      "hints": [
+        {
+          "item_id": "phone_freeze",
+          "type": "semantic",
+          "text": "电话里说 Web 可以继续。",
+          "evidence_spans": [
+            {
+              "turn_id": "adv_holdout_call-2",
+              "speaker_id": "david",
+              "start_ms": 5698,
+              "end_ms": 11043,
+              "quote": "Please hold the mobile build until the network test passes. The web build can go ahead."
+            }
+          ]
+        },
+        {
+          "item_id": "phone_fix",
+          "type": "semantic",
+          "text": "电话后来更新了验证人和时间。",
+          "evidence_spans": [
+            {
+              "turn_id": "adv_holdout_call-3",
+              "speaker_id": "david",
+              "start_ms": 11393,
+              "end_ms": 18134,
+              "quote": "Maya will check the fix at three this afternoon. I'll send the customer notice at five if Maya gives the all clear."
+            }
+          ]
+        },
+        {
+          "item_id": "phone_notice",
+          "type": "semantic",
+          "text": "David 说要等 Maya 确认通过，否则先打电话。",
+          "evidence_spans": [
+            {
+              "turn_id": "adv_holdout_call-3",
+              "speaker_id": "david",
+              "start_ms": 11393,
+              "end_ms": 18134,
+              "quote": "Maya will check the fix at three this afternoon. I'll send the customer notice at five if Maya gives the all clear."
+            },
+            {
+              "turn_id": "adv_holdout_call-4",
+              "speaker_id": "david",
+              "start_ms": 18484,
+              "end_ms": 23632,
+              "quote": "If the test fails, call me first so support can update the message before it goes out."
+            }
+          ]
+        },
+        {
+          "item_id": "phone_time",
+          "type": "semantic",
+          "text": "David 在电话里改为下午 5 点。",
+          "evidence_spans": [
+            {
+              "turn_id": "adv_holdout_call-3",
+              "speaker_id": "david",
+              "start_ms": 11393,
+              "end_ms": 18134,
+              "quote": "Maya will check the fix at three this afternoon. I'll send the customer notice at five if Maya gives the all clear."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adv_holdout_call_warmup",
+      "version": 1,
+      "clip_id": "adv_holdout_call",
+      "stage_role": "warmup",
+      "speaker_group": "david",
+      "is_holdout_speaker": true,
+      "prompt": "用 David 的电话开场做换人热身。",
+      "response_type": "single_choice",
+      "created_at": "2026-12-09T01:31:55.305745+00:00",
+      "point_ids": [
+        "adv_phone_transfer"
+      ],
+      "items": [
+        {
+          "id": "day",
+          "prompt": "电话里提到哪天上线？",
+          "answer": "tue",
+          "options": [
+            {
+              "id": "fri",
+              "label": "周五"
+            },
+            {
+              "id": "tue",
+              "label": "周二"
+            },
+            {
+              "id": "wed",
+              "label": "周三"
+            }
+          ],
+          "explanation": "支持团队已为周二上线备好人手。",
+          "evidence_spans": [
+            {
+              "turn_id": "adv_holdout_call-1",
+              "speaker_id": "david",
+              "start_ms": 0,
+              "end_ms": 5348,
+              "quote": "Hi, a quick update from support. We have enough people for the Tuesday launch."
+            }
+          ]
+        }
+      ],
+      "rubric": {
+        "pass_threshold": 1.0,
+        "items": [
+          {
+            "id": "day",
+            "answer": "tue",
+            "explanation": "支持团队已为周二上线备好人手。",
+            "evidence_spans": [
+              {
+                "turn_id": "adv_holdout_call-1",
+                "speaker_id": "david",
+                "start_ms": 0,
+                "end_ms": 5348,
+                "quote": "Hi, a quick update from support. We have enough people for the Tuesday launch."
+              }
+            ]
+          }
+        ]
+      },
+      "playback_policy": {
+        "initial_speed": 1.0,
+        "captions_default": false,
+        "hints_default": false,
+        "require_full_first_play": true,
+        "markers_enabled": true,
+        "recovery_steps": [
+          "marker_review",
+          "semantic",
+          "acoustic",
+          "evidence_span",
+          "relisten_without_text"
+        ],
+        "window": {
+          "start_ms": 0,
+          "end_ms": 5348
+        }
+      },
+      "hints": [
+        {
+          "item_id": "day",
+          "type": "semantic",
+          "text": "支持团队已为周二上线备好人手。",
+          "evidence_spans": [
+            {
+              "turn_id": "adv_holdout_call-1",
+              "speaker_id": "david",
+              "start_ms": 0,
+              "end_ms": 5348,
+              "quote": "Hi, a quick update from support. We have enough people for the Tuesday launch."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adv_meeting_3m_blind",
+      "version": 1,
+      "clip_id": "adv_meeting_3m",
+      "stage_role": "blind",
+      "speaker_group": "alice+ben+claire",
+      "is_holdout_speaker": false,
+      "prompt": "完整听完三人会议，再回答有关立场、措辞、范围和承诺的四道题。",
+      "response_type": "structured_multi_item",
+      "created_at": "2026-12-09T01:31:55.305745+00:00",
+      "point_ids": [
+        "adv_track_decisions",
+        "adv_meeting_repair"
+      ],
+      "items": [
+        {
+          "id": "reversal",
+          "prompt": "Ben 最终改为哪一天上线？",
+          "answer": "tue",
+          "options": [
+            {
+              "id": "fri",
+              "label": "周五"
+            },
+            {
+              "id": "tue",
+              "label": "周二"
+            },
+            {
+              "id": "wed",
+              "label": "周三"
+            }
+          ],
+          "explanation": "他原来坚持周五，听到旧手机测试组的崩溃率达到 6% 后改成周二。",
+          "evidence_spans": [
+            {
+              "turn_id": "adv_meeting_3m-2",
+              "speaker_id": "ben",
+              "start_ms": 8009,
+              "end_ms": 16519,
+              "quote": "I still think we should launch on Friday. The support team has people ready, and our customers already expect an update."
+            },
+            {
+              "turn_id": "adv_meeting_3m-6",
+              "speaker_id": "claire",
+              "start_ms": 38576,
+              "end_ms": 44748,
+              "quote": "The old build was at one percent. The new build hit six percent on older phones using a slow connection."
+            },
+            {
+              "turn_id": "adv_meeting_3m-10",
+              "speaker_id": "ben",
+              "start_ms": 68068,
+              "end_ms": 76611,
+              "quote": "All right. With that crash rate, I take back what I said. Let's move the launch from Friday to Tuesday."
+            }
+          ]
+        },
+        {
+          "id": "hedging",
+          "prompt": "Claire 如何回应最初的上线主张？",
+          "answer": "hesitate",
+          "options": [
+            {
+              "id": "agree",
+              "label": "直接同意"
+            },
+            {
+              "id": "hesitate",
+              "label": "委婉表示暂不签字"
+            },
+            {
+              "id": "cancel",
+              "label": "要求取消上线"
+            }
+          ],
+          "explanation": "她先认同对方的出发点，再用 slightly hesitant 缓和反对意见。",
+          "evidence_spans": [
+            {
+              "turn_id": "adv_meeting_3m-3",
+              "speaker_id": "claire",
+              "start_ms": 16869,
+              "end_ms": 23846,
+              "quote": "I see your point, though I'm slightly hesitant to sign off before we see how the latest mobile build holds up on older phones."
+            }
+          ]
+        },
+        {
+          "id": "freeze",
+          "prompt": "澄清后，哪个构建要冻结？",
+          "answer": "mobile",
+          "options": [
+            {
+              "id": "all",
+              "label": "全部构建"
+            },
+            {
+              "id": "mobile",
+              "label": "仅移动端"
+            },
+            {
+              "id": "web",
+              "label": "仅 Web 端"
+            }
+          ],
+          "explanation": "Alice 问 Web 是否也冻结，Ben 明确仅限移动端。",
+          "evidence_spans": [
+            {
+              "turn_id": "adv_meeting_3m-11",
+              "speaker_id": "alice",
+              "start_ms": 76961,
+              "end_ms": 84122,
+              "quote": "Tuesday works if we keep the fix small. When you say freeze the build, do you mean the web build too?"
+            },
+            {
+              "turn_id": "adv_meeting_3m-12",
+              "speaker_id": "ben",
+              "start_ms": 84472,
+              "end_ms": 92087,
+              "quote": "No. Freeze the mobile build only. The web build can keep moving because it doesn't share that code."
+            }
+          ]
+        },
+        {
+          "id": "commitments",
+          "prompt": "最后确认的验证和通知安排是什么？",
+          "answer": "four_six",
+          "options": [
+            {
+              "id": "four_six",
+              "label": "Claire 下午 4 点验证热修，Alice 下午 6 点发客户通知"
+            },
+            {
+              "id": "six_four",
+              "label": "Claire 下午 6 点验证热修，Alice 下午 4 点发客户通知"
+            },
+            {
+              "id": "ben_four",
+              "label": "Ben 下午 4 点验证热修，Claire 下午 6 点发客户通知"
+            }
+          ],
+          "explanation": "Claire 负责 4 点验证，Alice 负责 6 点通知。",
+          "evidence_spans": [
+            {
+              "turn_id": "adv_meeting_3m-13",
+              "speaker_id": "claire",
+              "start_ms": 92437,
+              "end_ms": 99941,
+              "quote": "I'll verify the hotfix at four this afternoon. I'll test the older phones with a slow connection, then report back here."
+            },
+            {
+              "turn_id": "adv_meeting_3m-14",
+              "speaker_id": "alice",
+              "start_ms": 100291,
+              "end_ms": 107416,
+              "quote": "I'll send the customer notice at six this evening. I'll give them the Tuesday date and a short reason for the delay."
+            }
+          ]
+        }
+      ],
+      "rubric": {
+        "pass_threshold": 1.0,
+        "items": [
+          {
+            "id": "reversal",
+            "answer": "tue",
+            "explanation": "他原来坚持周五，听到旧手机测试组的崩溃率达到 6% 后改成周二。",
+            "evidence_spans": [
+              {
+                "turn_id": "adv_meeting_3m-2",
+                "speaker_id": "ben",
+                "start_ms": 8009,
+                "end_ms": 16519,
+                "quote": "I still think we should launch on Friday. The support team has people ready, and our customers already expect an update."
+              },
+              {
+                "turn_id": "adv_meeting_3m-6",
+                "speaker_id": "claire",
+                "start_ms": 38576,
+                "end_ms": 44748,
+                "quote": "The old build was at one percent. The new build hit six percent on older phones using a slow connection."
+              },
+              {
+                "turn_id": "adv_meeting_3m-10",
+                "speaker_id": "ben",
+                "start_ms": 68068,
+                "end_ms": 76611,
+                "quote": "All right. With that crash rate, I take back what I said. Let's move the launch from Friday to Tuesday."
+              }
+            ]
+          },
+          {
+            "id": "hedging",
+            "answer": "hesitate",
+            "explanation": "她先认同对方的出发点，再用 slightly hesitant 缓和反对意见。",
+            "evidence_spans": [
+              {
+                "turn_id": "adv_meeting_3m-3",
+                "speaker_id": "claire",
+                "start_ms": 16869,
+                "end_ms": 23846,
+                "quote": "I see your point, though I'm slightly hesitant to sign off before we see how the latest mobile build holds up on older phones."
+              }
+            ]
+          },
+          {
+            "id": "freeze",
+            "answer": "mobile",
+            "explanation": "Alice 问 Web 是否也冻结，Ben 明确仅限移动端。",
+            "evidence_spans": [
+              {
+                "turn_id": "adv_meeting_3m-11",
+                "speaker_id": "alice",
+                "start_ms": 76961,
+                "end_ms": 84122,
+                "quote": "Tuesday works if we keep the fix small. When you say freeze the build, do you mean the web build too?"
+              },
+              {
+                "turn_id": "adv_meeting_3m-12",
+                "speaker_id": "ben",
+                "start_ms": 84472,
+                "end_ms": 92087,
+                "quote": "No. Freeze the mobile build only. The web build can keep moving because it doesn't share that code."
+              }
+            ]
+          },
+          {
+            "id": "commitments",
+            "answer": "four_six",
+            "explanation": "Claire 负责 4 点验证，Alice 负责 6 点通知。",
+            "evidence_spans": [
+              {
+                "turn_id": "adv_meeting_3m-13",
+                "speaker_id": "claire",
+                "start_ms": 92437,
+                "end_ms": 99941,
+                "quote": "I'll verify the hotfix at four this afternoon. I'll test the older phones with a slow connection, then report back here."
+              },
+              {
+                "turn_id": "adv_meeting_3m-14",
+                "speaker_id": "alice",
+                "start_ms": 100291,
+                "end_ms": 107416,
+                "quote": "I'll send the customer notice at six this evening. I'll give them the Tuesday date and a short reason for the delay."
+              }
+            ]
+          }
+        ]
+      },
+      "playback_policy": {
+        "initial_speed": 1.0,
+        "captions_default": false,
+        "hints_default": false,
+        "require_full_first_play": true,
+        "markers_enabled": true,
+        "recovery_steps": [
+          "marker_review",
+          "semantic",
+          "acoustic",
+          "evidence_span",
+          "relisten_without_text"
+        ]
+      },
+      "hints": [
+        {
+          "item_id": "reversal",
+          "type": "semantic",
+          "text": "他原来坚持周五，听到旧手机测试组的崩溃率达到 6% 后改成周二。",
+          "evidence_spans": [
+            {
+              "turn_id": "adv_meeting_3m-2",
+              "speaker_id": "ben",
+              "start_ms": 8009,
+              "end_ms": 16519,
+              "quote": "I still think we should launch on Friday. The support team has people ready, and our customers already expect an update."
+            },
+            {
+              "turn_id": "adv_meeting_3m-6",
+              "speaker_id": "claire",
+              "start_ms": 38576,
+              "end_ms": 44748,
+              "quote": "The old build was at one percent. The new build hit six percent on older phones using a slow connection."
+            },
+            {
+              "turn_id": "adv_meeting_3m-10",
+              "speaker_id": "ben",
+              "start_ms": 68068,
+              "end_ms": 76611,
+              "quote": "All right. With that crash rate, I take back what I said. Let's move the launch from Friday to Tuesday."
+            }
+          ]
+        },
+        {
+          "item_id": "hedging",
+          "type": "semantic",
+          "text": "她先认同对方的出发点，再用 slightly hesitant 缓和反对意见。",
+          "evidence_spans": [
+            {
+              "turn_id": "adv_meeting_3m-3",
+              "speaker_id": "claire",
+              "start_ms": 16869,
+              "end_ms": 23846,
+              "quote": "I see your point, though I'm slightly hesitant to sign off before we see how the latest mobile build holds up on older phones."
+            }
+          ]
+        },
+        {
+          "item_id": "freeze",
+          "type": "semantic",
+          "text": "Alice 问 Web 是否也冻结，Ben 明确仅限移动端。",
+          "evidence_spans": [
+            {
+              "turn_id": "adv_meeting_3m-11",
+              "speaker_id": "alice",
+              "start_ms": 76961,
+              "end_ms": 84122,
+              "quote": "Tuesday works if we keep the fix small. When you say freeze the build, do you mean the web build too?"
+            },
+            {
+              "turn_id": "adv_meeting_3m-12",
+              "speaker_id": "ben",
+              "start_ms": 84472,
+              "end_ms": 92087,
+              "quote": "No. Freeze the mobile build only. The web build can keep moving because it doesn't share that code."
+            }
+          ]
+        },
+        {
+          "item_id": "commitments",
+          "type": "semantic",
+          "text": "Claire 负责 4 点验证，Alice 负责 6 点通知。",
+          "evidence_spans": [
+            {
+              "turn_id": "adv_meeting_3m-13",
+              "speaker_id": "claire",
+              "start_ms": 92437,
+              "end_ms": 99941,
+              "quote": "I'll verify the hotfix at four this afternoon. I'll test the older phones with a slow connection, then report back here."
+            },
+            {
+              "turn_id": "adv_meeting_3m-14",
+              "speaker_id": "alice",
+              "start_ms": 100291,
+              "end_ms": 107416,
+              "quote": "I'll send the customer notice at six this evening. I'll give them the Tuesday date and a short reason for the delay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core_holdout_holdout",
+      "version": 1,
+      "clip_id": "core_holdout",
+      "stage_role": "holdout",
+      "speaker_group": "claire",
+      "is_holdout_speaker": true,
+      "prompt": "隔天换到咖啡馆声线，完整听验收片段后作答。",
+      "response_type": "single_choice",
+      "created_at": "2026-12-09T01:31:55.305745+00:00",
+      "point_ids": [
+        "core_reductions",
+        "core_context",
+        "core_cafe_voice"
+      ],
+      "items": [
+        {
+          "id": "name",
+          "prompt": "她听清名字了吗？",
+          "answer": "couldn't",
+          "options": [
+            {
+              "id": "could",
+              "label": "could"
+            },
+            {
+              "id": "couldn't",
+              "label": "couldn't"
+            }
+          ],
+          "explanation": "音乐盖住了名字。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_holdout-2",
+              "speaker_id": "claire",
+              "start_ms": 3303,
+              "end_ms": 4885,
+              "quote": "I couldn't hear the name over the music."
+            }
+          ]
+        },
+        {
+          "id": "leave_note",
+          "prompt": "她用了哪个形式说要留张纸条？",
+          "answer": "gonna",
+          "options": [
+            {
+              "id": "going to",
+              "label": "going to"
+            },
+            {
+              "id": "gonna",
+              "label": "gonna"
+            }
+          ],
+          "explanation": "这里用了缩约 gonna。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_holdout-3",
+              "speaker_id": "claire",
+              "start_ms": 5235,
+              "end_ms": 6769,
+              "quote": "I'm gonna leave a note before I go."
+            }
+          ]
+        },
+        {
+          "id": "receipt",
+          "prompt": "关于收据，她怎样起问？",
+          "answer": "did you",
+          "options": [
+            {
+              "id": "did you",
+              "label": "Did you"
+            },
+            {
+              "id": "do you",
+              "label": "Do you"
+            }
+          ],
+          "explanation": "她问的是是否已经保留收据。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_holdout-4",
+              "speaker_id": "claire",
+              "start_ms": 7119,
+              "end_ms": 8714,
+              "quote": "Did you save a copy of the receipt?"
+            }
+          ]
+        }
+      ],
+      "rubric": {
+        "pass_threshold": 1.0,
+        "items": [
+          {
+            "id": "name",
+            "answer": "couldn't",
+            "explanation": "音乐盖住了名字。",
+            "evidence_spans": [
+              {
+                "turn_id": "core_holdout-2",
+                "speaker_id": "claire",
+                "start_ms": 3303,
+                "end_ms": 4885,
+                "quote": "I couldn't hear the name over the music."
+              }
+            ]
+          },
+          {
+            "id": "leave_note",
+            "answer": "gonna",
+            "explanation": "这里用了缩约 gonna。",
+            "evidence_spans": [
+              {
+                "turn_id": "core_holdout-3",
+                "speaker_id": "claire",
+                "start_ms": 5235,
+                "end_ms": 6769,
+                "quote": "I'm gonna leave a note before I go."
+              }
+            ]
+          },
+          {
+            "id": "receipt",
+            "answer": "did you",
+            "explanation": "她问的是是否已经保留收据。",
+            "evidence_spans": [
+              {
+                "turn_id": "core_holdout-4",
+                "speaker_id": "claire",
+                "start_ms": 7119,
+                "end_ms": 8714,
+                "quote": "Did you save a copy of the receipt?"
+              }
+            ]
+          }
+        ]
+      },
+      "playback_policy": {
+        "initial_speed": 1.0,
+        "captions_default": false,
+        "hints_default": false,
+        "require_full_first_play": true,
+        "markers_enabled": true,
+        "recovery_steps": [
+          "marker_review",
+          "semantic",
+          "acoustic",
+          "evidence_span",
+          "relisten_without_text"
+        ],
+        "window": {
+          "start_ms": 3303,
+          "end_ms": 8714
+        }
+      },
+      "hints": [
+        {
+          "item_id": "name",
+          "type": "semantic",
+          "text": "音乐盖住了名字。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_holdout-2",
+              "speaker_id": "claire",
+              "start_ms": 3303,
+              "end_ms": 4885,
+              "quote": "I couldn't hear the name over the music."
+            }
+          ]
+        },
+        {
+          "item_id": "leave_note",
+          "type": "semantic",
+          "text": "这里用了缩约 gonna。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_holdout-3",
+              "speaker_id": "claire",
+              "start_ms": 5235,
+              "end_ms": 6769,
+              "quote": "I'm gonna leave a note before I go."
+            }
+          ]
+        },
+        {
+          "item_id": "receipt",
+          "type": "semantic",
+          "text": "她问的是是否已经保留收据。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_holdout-4",
+              "speaker_id": "claire",
+              "start_ms": 7119,
+              "end_ms": 8714,
+              "quote": "Did you save a copy of the receipt?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core_holdout_warmup",
+      "version": 1,
+      "clip_id": "core_holdout",
+      "stage_role": "warmup",
+      "speaker_group": "claire",
+      "is_holdout_speaker": true,
+      "prompt": "听咖啡馆声线的第一句，辨认肯定和否定。",
+      "response_type": "single_choice",
+      "created_at": "2026-12-09T01:31:55.305745+00:00",
+      "point_ids": [
+        "core_reductions",
+        "core_cafe_voice"
+      ],
+      "items": [
+        {
+          "id": "ticket",
+          "prompt": "Claire 用哪个形式说找不到车票？",
+          "answer": "couldn't",
+          "options": [
+            {
+              "id": "could",
+              "label": "could"
+            },
+            {
+              "id": "couldn't",
+              "label": "couldn't"
+            }
+          ],
+          "explanation": "她找不到车票，所以后半句用 couldn't。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_holdout-1",
+              "speaker_id": "claire",
+              "start_ms": 0,
+              "end_ms": 2953,
+              "quote": "I could take the early train, but I couldn't find my ticket."
+            }
+          ]
+        }
+      ],
+      "rubric": {
+        "pass_threshold": 1.0,
+        "items": [
+          {
+            "id": "ticket",
+            "answer": "couldn't",
+            "explanation": "她找不到车票，所以后半句用 couldn't。",
+            "evidence_spans": [
+              {
+                "turn_id": "core_holdout-1",
+                "speaker_id": "claire",
+                "start_ms": 0,
+                "end_ms": 2953,
+                "quote": "I could take the early train, but I couldn't find my ticket."
+              }
+            ]
+          }
+        ]
+      },
+      "playback_policy": {
+        "initial_speed": 1.0,
+        "captions_default": false,
+        "hints_default": false,
+        "require_full_first_play": true,
+        "markers_enabled": true,
+        "recovery_steps": [
+          "marker_review",
+          "semantic",
+          "acoustic",
+          "evidence_span",
+          "relisten_without_text"
+        ],
+        "window": {
+          "start_ms": 0,
+          "end_ms": 2953
+        }
+      },
+      "hints": [
+        {
+          "item_id": "ticket",
+          "type": "semantic",
+          "text": "她找不到车票，所以后半句用 couldn't。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_holdout-1",
+              "speaker_id": "claire",
+              "start_ms": 0,
+              "end_ms": 2953,
+              "quote": "I could take the early train, but I couldn't find my ticket."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core_primary_blind",
+      "version": 1,
+      "clip_id": "core_primary",
+      "stage_role": "blind",
+      "speaker_group": "alice+ben",
+      "is_holdout_speaker": false,
+      "prompt": "先完整盲听并标记卡住的位置，再填写听到的形式。",
+      "response_type": "minimal_pair_dictation",
+      "created_at": "2026-12-09T01:31:55.305745+00:00",
+      "point_ids": [
+        "core_reductions",
+        "core_context"
+      ],
+      "items": [
+        {
+          "id": "could",
+          "response_type": "minimal_pair_dictation",
+          "prompt": "I ____ finish the draft by noon.",
+          "answer": "could",
+          "explanation": "第一小句在说能完成草稿。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_primary-1",
+              "speaker_id": "alice",
+              "start_ms": 266,
+              "end_ms": 649,
+              "quote": "could"
+            }
+          ]
+        },
+        {
+          "id": "couldnt",
+          "response_type": "minimal_pair_dictation",
+          "prompt": "Actually I ____ reach the client.",
+          "answer": "couldn't",
+          "explanation": "actually 之后转折，联系客户这件事没成功。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_primary-1",
+              "speaker_id": "alice",
+              "start_ms": 3215,
+              "end_ms": 3752,
+              "quote": "couldn't"
+            }
+          ]
+        },
+        {
+          "id": "gonna",
+          "response_type": "minimal_pair_dictation",
+          "prompt": "Are you ____ send the notes today?",
+          "answer": "gonna",
+          "explanation": "第一种安排是今天发送笔记。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_primary-2",
+              "speaker_id": "ben",
+              "start_ms": 5561,
+              "end_ms": 5983,
+              "quote": "gonna"
+            }
+          ]
+        },
+        {
+          "id": "going_to",
+          "response_type": "minimal_pair_dictation",
+          "prompt": "Or are we ____ review them tomorrow?",
+          "answer": "going to",
+          "explanation": "第二种安排是明天一起看。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_primary-2",
+              "speaker_id": "ben",
+              "start_ms": 8153,
+              "end_ms": 8818,
+              "quote": "going to"
+            }
+          ]
+        },
+        {
+          "id": "did_you",
+          "response_type": "minimal_pair_dictation",
+          "prompt": "____ check the server logs before you left?",
+          "answer": "did you",
+          "explanation": "问的是离开前是否检查过日志。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_primary-3",
+              "speaker_id": "alice",
+              "start_ms": 10278,
+              "end_ms": 10792,
+              "quote": "Did you"
+            }
+          ]
+        }
+      ],
+      "rubric": {
+        "pass_threshold": 1.0,
+        "items": [
+          {
+            "id": "could",
+            "answer": "could",
+            "explanation": "第一小句在说能完成草稿。",
+            "evidence_spans": [
+              {
+                "turn_id": "core_primary-1",
+                "speaker_id": "alice",
+                "start_ms": 266,
+                "end_ms": 649,
+                "quote": "could"
+              }
+            ]
+          },
+          {
+            "id": "couldnt",
+            "answer": "couldn't",
+            "explanation": "actually 之后转折，联系客户这件事没成功。",
+            "evidence_spans": [
+              {
+                "turn_id": "core_primary-1",
+                "speaker_id": "alice",
+                "start_ms": 3215,
+                "end_ms": 3752,
+                "quote": "couldn't"
+              }
+            ]
+          },
+          {
+            "id": "gonna",
+            "answer": "gonna",
+            "explanation": "第一种安排是今天发送笔记。",
+            "evidence_spans": [
+              {
+                "turn_id": "core_primary-2",
+                "speaker_id": "ben",
+                "start_ms": 5561,
+                "end_ms": 5983,
+                "quote": "gonna"
+              }
+            ]
+          },
+          {
+            "id": "going_to",
+            "answer": "going to",
+            "explanation": "第二种安排是明天一起看。",
+            "evidence_spans": [
+              {
+                "turn_id": "core_primary-2",
+                "speaker_id": "ben",
+                "start_ms": 8153,
+                "end_ms": 8818,
+                "quote": "going to"
+              }
+            ]
+          },
+          {
+            "id": "did_you",
+            "answer": "did you",
+            "explanation": "问的是离开前是否检查过日志。",
+            "evidence_spans": [
+              {
+                "turn_id": "core_primary-3",
+                "speaker_id": "alice",
+                "start_ms": 10278,
+                "end_ms": 10792,
+                "quote": "Did you"
+              }
+            ]
+          }
+        ]
+      },
+      "playback_policy": {
+        "initial_speed": 1.0,
+        "captions_default": false,
+        "hints_default": false,
+        "require_full_first_play": true,
+        "markers_enabled": true,
+        "recovery_steps": [
+          "marker_review",
+          "semantic",
+          "acoustic",
+          "evidence_span",
+          "relisten_without_text"
+        ]
+      },
+      "hints": [
+        {
+          "item_id": "could",
+          "type": "semantic",
+          "text": "第一小句在说能完成草稿。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_primary-1",
+              "speaker_id": "alice",
+              "start_ms": 266,
+              "end_ms": 649,
+              "quote": "could"
+            }
+          ]
+        },
+        {
+          "item_id": "could",
+          "type": "acoustic",
+          "text": "注意 could 的短元音和轻收尾。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_primary-1",
+              "speaker_id": "alice",
+              "start_ms": 266,
+              "end_ms": 649,
+              "quote": "could"
+            }
+          ]
+        },
+        {
+          "item_id": "could",
+          "type": "evidence_span",
+          "text": "先听目标词的最小片段，再关字回听整句。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_primary-1",
+              "speaker_id": "alice",
+              "start_ms": 266,
+              "end_ms": 649,
+              "quote": "could"
+            }
+          ]
+        },
+        {
+          "item_id": "couldnt",
+          "type": "semantic",
+          "text": "actually 之后转折，联系客户这件事没成功。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_primary-1",
+              "speaker_id": "alice",
+              "start_ms": 3215,
+              "end_ms": 3752,
+              "quote": "couldn't"
+            }
+          ]
+        },
+        {
+          "item_id": "couldnt",
+          "type": "acoustic",
+          "text": "注意 /d/ 后紧跟的鼻音，词尾 /t/ 可能很轻。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_primary-1",
+              "speaker_id": "alice",
+              "start_ms": 3215,
+              "end_ms": 3752,
+              "quote": "couldn't"
+            }
+          ]
+        },
+        {
+          "item_id": "couldnt",
+          "type": "evidence_span",
+          "text": "先听目标词的最小片段，再关字回听整句。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_primary-1",
+              "speaker_id": "alice",
+              "start_ms": 3215,
+              "end_ms": 3752,
+              "quote": "couldn't"
+            }
+          ]
+        },
+        {
+          "item_id": "gonna",
+          "type": "semantic",
+          "text": "第一种安排是今天发送笔记。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_primary-2",
+              "speaker_id": "ben",
+              "start_ms": 5561,
+              "end_ms": 5983,
+              "quote": "gonna"
+            }
+          ]
+        },
+        {
+          "item_id": "gonna",
+          "type": "acoustic",
+          "text": "听两个紧邻的音节，第二个是弱读元音。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_primary-2",
+              "speaker_id": "ben",
+              "start_ms": 5561,
+              "end_ms": 5983,
+              "quote": "gonna"
+            }
+          ]
+        },
+        {
+          "item_id": "gonna",
+          "type": "evidence_span",
+          "text": "先听目标词的最小片段，再关字回听整句。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_primary-2",
+              "speaker_id": "ben",
+              "start_ms": 5561,
+              "end_ms": 5983,
+              "quote": "gonna"
+            }
+          ]
+        },
+        {
+          "item_id": "going_to",
+          "type": "semantic",
+          "text": "第二种安排是明天一起看。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_primary-2",
+              "speaker_id": "ben",
+              "start_ms": 8153,
+              "end_ms": 8818,
+              "quote": "going to"
+            }
+          ]
+        },
+        {
+          "item_id": "going_to",
+          "type": "acoustic",
+          "text": "听 going 的两拍与后面较弱的 to。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_primary-2",
+              "speaker_id": "ben",
+              "start_ms": 8153,
+              "end_ms": 8818,
+              "quote": "going to"
+            }
+          ]
+        },
+        {
+          "item_id": "going_to",
+          "type": "evidence_span",
+          "text": "先听目标词的最小片段，再关字回听整句。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_primary-2",
+              "speaker_id": "ben",
+              "start_ms": 8153,
+              "end_ms": 8818,
+              "quote": "going to"
+            }
+          ]
+        },
+        {
+          "item_id": "did_you",
+          "type": "semantic",
+          "text": "问的是离开前是否检查过日志。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_primary-3",
+              "speaker_id": "alice",
+              "start_ms": 10278,
+              "end_ms": 10792,
+              "quote": "Did you"
+            }
+          ]
+        },
+        {
+          "item_id": "did_you",
+          "type": "acoustic",
+          "text": "注意 did 词尾与 you 开头相接，可能听到近似 /dʒ/ 的音。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_primary-3",
+              "speaker_id": "alice",
+              "start_ms": 10278,
+              "end_ms": 10792,
+              "quote": "Did you"
+            }
+          ]
+        },
+        {
+          "item_id": "did_you",
+          "type": "evidence_span",
+          "text": "先听目标词的最小片段，再关字回听整句。",
+          "evidence_spans": [
+            {
+              "turn_id": "core_primary-3",
+              "speaker_id": "alice",
+              "start_ms": 10278,
+              "end_ms": 10792,
+              "quote": "Did you"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l0_holdout_holdout",
+      "version": 1,
+      "clip_id": "l0_holdout",
+      "stage_role": "holdout",
+      "speaker_group": "ben",
+      "is_holdout_speaker": true,
+      "prompt": "按听到的顺序选出三个动作。",
+      "response_type": "action_choice",
+      "created_at": "2026-12-09T01:31:55.305745+00:00",
+      "point_ids": [
+        "l0_action_words",
+        "l0_new_voice"
+      ],
+      "items": [
+        {
+          "id": "action_1",
+          "prompt": "第 1 句指令对应哪个动作？",
+          "answer": "stand_up",
+          "options": [
+            {
+              "id": "sit_down",
+              "label": "坐下"
+            },
+            {
+              "id": "stand_up",
+              "label": "站起来"
+            },
+            {
+              "id": "open_window",
+              "label": "打开窗户"
+            },
+            {
+              "id": "close_door",
+              "label": "关门"
+            }
+          ],
+          "explanation": "注意动词和方向或对象，整句是 Stand up quickly.",
+          "evidence_spans": [
+            {
+              "turn_id": "l0_holdout-2",
+              "speaker_id": "ben",
+              "start_ms": 1180,
+              "end_ms": 2326,
+              "quote": "Stand up quickly."
+            }
+          ]
+        },
+        {
+          "id": "action_2",
+          "prompt": "第 2 句指令对应哪个动作？",
+          "answer": "sit_down",
+          "options": [
+            {
+              "id": "sit_down",
+              "label": "坐下"
+            },
+            {
+              "id": "stand_up",
+              "label": "站起来"
+            },
+            {
+              "id": "open_window",
+              "label": "打开窗户"
+            },
+            {
+              "id": "close_door",
+              "label": "关门"
+            }
+          ],
+          "explanation": "注意动词和方向或对象，整句是 Sit down, please.",
+          "evidence_spans": [
+            {
+              "turn_id": "l0_holdout-3",
+              "speaker_id": "ben",
+              "start_ms": 2676,
+              "end_ms": 4359,
+              "quote": "Sit down, please."
+            }
+          ]
+        },
+        {
+          "id": "action_3",
+          "prompt": "第 3 句指令对应哪个动作？",
+          "answer": "open_window",
+          "options": [
+            {
+              "id": "sit_down",
+              "label": "坐下"
+            },
+            {
+              "id": "stand_up",
+              "label": "站起来"
+            },
+            {
+              "id": "open_window",
+              "label": "打开窗户"
+            },
+            {
+              "id": "close_door",
+              "label": "关门"
+            }
+          ],
+          "explanation": "注意动词和方向或对象，整句是 Open the window.",
+          "evidence_spans": [
+            {
+              "turn_id": "l0_holdout-4",
+              "speaker_id": "ben",
+              "start_ms": 4709,
+              "end_ms": 5533,
+              "quote": "Open the window."
+            }
+          ]
+        }
+      ],
+      "rubric": {
+        "pass_threshold": 1.0,
+        "items": [
+          {
+            "id": "action_1",
+            "answer": "stand_up",
+            "explanation": "注意动词和方向或对象，整句是 Stand up quickly.",
+            "evidence_spans": [
+              {
+                "turn_id": "l0_holdout-2",
+                "speaker_id": "ben",
+                "start_ms": 1180,
+                "end_ms": 2326,
+                "quote": "Stand up quickly."
+              }
+            ]
+          },
+          {
+            "id": "action_2",
+            "answer": "sit_down",
+            "explanation": "注意动词和方向或对象，整句是 Sit down, please.",
+            "evidence_spans": [
+              {
+                "turn_id": "l0_holdout-3",
+                "speaker_id": "ben",
+                "start_ms": 2676,
+                "end_ms": 4359,
+                "quote": "Sit down, please."
+              }
+            ]
+          },
+          {
+            "id": "action_3",
+            "answer": "open_window",
+            "explanation": "注意动词和方向或对象，整句是 Open the window.",
+            "evidence_spans": [
+              {
+                "turn_id": "l0_holdout-4",
+                "speaker_id": "ben",
+                "start_ms": 4709,
+                "end_ms": 5533,
+                "quote": "Open the window."
+              }
+            ]
+          }
+        ]
+      },
+      "playback_policy": {
+        "initial_speed": 1.0,
+        "captions_default": false,
+        "hints_default": false,
+        "require_full_first_play": true,
+        "markers_enabled": true,
+        "recovery_steps": [
+          "marker_review",
+          "semantic",
+          "acoustic",
+          "evidence_span",
+          "relisten_without_text"
+        ],
+        "window": {
+          "start_ms": 1180,
+          "end_ms": 5533
+        }
+      },
+      "hints": [
+        {
+          "item_id": "action_1",
+          "type": "semantic",
+          "text": "注意动词和方向或对象，整句是 Stand up quickly.",
+          "evidence_spans": [
+            {
+              "turn_id": "l0_holdout-2",
+              "speaker_id": "ben",
+              "start_ms": 1180,
+              "end_ms": 2326,
+              "quote": "Stand up quickly."
+            }
+          ]
+        },
+        {
+          "item_id": "action_2",
+          "type": "semantic",
+          "text": "注意动词和方向或对象，整句是 Sit down, please.",
+          "evidence_spans": [
+            {
+              "turn_id": "l0_holdout-3",
+              "speaker_id": "ben",
+              "start_ms": 2676,
+              "end_ms": 4359,
+              "quote": "Sit down, please."
+            }
+          ]
+        },
+        {
+          "item_id": "action_3",
+          "type": "semantic",
+          "text": "注意动词和方向或对象，整句是 Open the window.",
+          "evidence_spans": [
+            {
+              "turn_id": "l0_holdout-4",
+              "speaker_id": "ben",
+              "start_ms": 4709,
+              "end_ms": 5533,
+              "quote": "Open the window."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l0_holdout_warmup",
+      "version": 1,
+      "clip_id": "l0_holdout",
+      "stage_role": "warmup",
+      "speaker_group": "ben",
+      "is_holdout_speaker": true,
+      "prompt": "换成 Ben 的声线，听一条指令热身。",
+      "response_type": "single_choice",
+      "created_at": "2026-12-09T01:31:55.305745+00:00",
+      "point_ids": [
+        "l0_action_words",
+        "l0_new_voice"
+      ],
+      "items": [
+        {
+          "id": "action_1",
+          "prompt": "第 1 句指令对应哪个动作？",
+          "answer": "close_door",
+          "options": [
+            {
+              "id": "sit_down",
+              "label": "坐下"
+            },
+            {
+              "id": "stand_up",
+              "label": "站起来"
+            },
+            {
+              "id": "open_window",
+              "label": "打开窗户"
+            },
+            {
+              "id": "close_door",
+              "label": "关门"
+            }
+          ],
+          "explanation": "注意动词和方向或对象，整句是 Close the door.",
+          "evidence_spans": [
+            {
+              "turn_id": "l0_holdout-1",
+              "speaker_id": "ben",
+              "start_ms": 0,
+              "end_ms": 830,
+              "quote": "Close the door."
+            }
+          ]
+        }
+      ],
+      "rubric": {
+        "pass_threshold": 1.0,
+        "items": [
+          {
+            "id": "action_1",
+            "answer": "close_door",
+            "explanation": "注意动词和方向或对象，整句是 Close the door.",
+            "evidence_spans": [
+              {
+                "turn_id": "l0_holdout-1",
+                "speaker_id": "ben",
+                "start_ms": 0,
+                "end_ms": 830,
+                "quote": "Close the door."
+              }
+            ]
+          }
+        ]
+      },
+      "playback_policy": {
+        "initial_speed": 1.0,
+        "captions_default": false,
+        "hints_default": false,
+        "require_full_first_play": true,
+        "markers_enabled": true,
+        "recovery_steps": [
+          "marker_review",
+          "semantic",
+          "acoustic",
+          "evidence_span",
+          "relisten_without_text"
+        ],
+        "window": {
+          "start_ms": 0,
+          "end_ms": 830
+        }
+      },
+      "hints": [
+        {
+          "item_id": "action_1",
+          "type": "semantic",
+          "text": "注意动词和方向或对象，整句是 Close the door.",
+          "evidence_spans": [
+            {
+              "turn_id": "l0_holdout-1",
+              "speaker_id": "ben",
+              "start_ms": 0,
+              "end_ms": 830,
+              "quote": "Close the door."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l0_primary_blind",
+      "version": 1,
+      "clip_id": "l0_primary",
+      "stage_role": "blind",
+      "speaker_group": "alice",
+      "is_holdout_speaker": false,
+      "prompt": "听完整段，再为每句指令选动作。",
+      "response_type": "action_choice",
+      "created_at": "2026-12-09T01:31:55.305745+00:00",
+      "point_ids": [
+        "l0_action_words"
+      ],
+      "items": [
+        {
+          "id": "action_1",
+          "prompt": "第 1 句指令对应哪个动作？",
+          "answer": "sit_down",
+          "options": [
+            {
+              "id": "sit_down",
+              "label": "坐下"
+            },
+            {
+              "id": "stand_up",
+              "label": "站起来"
+            },
+            {
+              "id": "open_window",
+              "label": "打开窗户"
+            },
+            {
+              "id": "close_door",
+              "label": "关门"
+            }
+          ],
+          "explanation": "注意动词和方向或对象，整句是 Sit down, please.",
+          "evidence_spans": [
+            {
+              "turn_id": "l0_primary-1",
+              "speaker_id": "alice",
+              "start_ms": 0,
+              "end_ms": 1683,
+              "quote": "Sit down, please."
+            }
+          ]
+        },
+        {
+          "id": "action_2",
+          "prompt": "第 2 句指令对应哪个动作？",
+          "answer": "stand_up",
+          "options": [
+            {
+              "id": "sit_down",
+              "label": "坐下"
+            },
+            {
+              "id": "stand_up",
+              "label": "站起来"
+            },
+            {
+              "id": "open_window",
+              "label": "打开窗户"
+            },
+            {
+              "id": "close_door",
+              "label": "关门"
+            }
+          ],
+          "explanation": "注意动词和方向或对象，整句是 Stand up quickly.",
+          "evidence_spans": [
+            {
+              "turn_id": "l0_primary-2",
+              "speaker_id": "alice",
+              "start_ms": 2033,
+              "end_ms": 3179,
+              "quote": "Stand up quickly."
+            }
+          ]
+        },
+        {
+          "id": "action_3",
+          "prompt": "第 3 句指令对应哪个动作？",
+          "answer": "open_window",
+          "options": [
+            {
+              "id": "sit_down",
+              "label": "坐下"
+            },
+            {
+              "id": "stand_up",
+              "label": "站起来"
+            },
+            {
+              "id": "open_window",
+              "label": "打开窗户"
+            },
+            {
+              "id": "close_door",
+              "label": "关门"
+            }
+          ],
+          "explanation": "注意动词和方向或对象，整句是 Open the window.",
+          "evidence_spans": [
+            {
+              "turn_id": "l0_primary-3",
+              "speaker_id": "alice",
+              "start_ms": 3529,
+              "end_ms": 4353,
+              "quote": "Open the window."
+            }
+          ]
+        },
+        {
+          "id": "action_4",
+          "prompt": "第 4 句指令对应哪个动作？",
+          "answer": "close_door",
+          "options": [
+            {
+              "id": "sit_down",
+              "label": "坐下"
+            },
+            {
+              "id": "stand_up",
+              "label": "站起来"
+            },
+            {
+              "id": "open_window",
+              "label": "打开窗户"
+            },
+            {
+              "id": "close_door",
+              "label": "关门"
+            }
+          ],
+          "explanation": "注意动词和方向或对象，整句是 Close the door.",
+          "evidence_spans": [
+            {
+              "turn_id": "l0_primary-4",
+              "speaker_id": "alice",
+              "start_ms": 4703,
+              "end_ms": 5533,
+              "quote": "Close the door."
+            }
+          ]
+        }
+      ],
+      "rubric": {
+        "pass_threshold": 1.0,
+        "items": [
+          {
+            "id": "action_1",
+            "answer": "sit_down",
+            "explanation": "注意动词和方向或对象，整句是 Sit down, please.",
+            "evidence_spans": [
+              {
+                "turn_id": "l0_primary-1",
+                "speaker_id": "alice",
+                "start_ms": 0,
+                "end_ms": 1683,
+                "quote": "Sit down, please."
+              }
+            ]
+          },
+          {
+            "id": "action_2",
+            "answer": "stand_up",
+            "explanation": "注意动词和方向或对象，整句是 Stand up quickly.",
+            "evidence_spans": [
+              {
+                "turn_id": "l0_primary-2",
+                "speaker_id": "alice",
+                "start_ms": 2033,
+                "end_ms": 3179,
+                "quote": "Stand up quickly."
+              }
+            ]
+          },
+          {
+            "id": "action_3",
+            "answer": "open_window",
+            "explanation": "注意动词和方向或对象，整句是 Open the window.",
+            "evidence_spans": [
+              {
+                "turn_id": "l0_primary-3",
+                "speaker_id": "alice",
+                "start_ms": 3529,
+                "end_ms": 4353,
+                "quote": "Open the window."
+              }
+            ]
+          },
+          {
+            "id": "action_4",
+            "answer": "close_door",
+            "explanation": "注意动词和方向或对象，整句是 Close the door.",
+            "evidence_spans": [
+              {
+                "turn_id": "l0_primary-4",
+                "speaker_id": "alice",
+                "start_ms": 4703,
+                "end_ms": 5533,
+                "quote": "Close the door."
+              }
+            ]
+          }
+        ]
+      },
+      "playback_policy": {
+        "initial_speed": 1.0,
+        "captions_default": false,
+        "hints_default": false,
+        "require_full_first_play": true,
+        "markers_enabled": true,
+        "recovery_steps": [
+          "marker_review",
+          "semantic",
+          "acoustic",
+          "evidence_span",
+          "relisten_without_text"
+        ]
+      },
+      "hints": [
+        {
+          "item_id": "action_1",
+          "type": "semantic",
+          "text": "注意动词和方向或对象，整句是 Sit down, please.",
+          "evidence_spans": [
+            {
+              "turn_id": "l0_primary-1",
+              "speaker_id": "alice",
+              "start_ms": 0,
+              "end_ms": 1683,
+              "quote": "Sit down, please."
+            }
+          ]
+        },
+        {
+          "item_id": "action_2",
+          "type": "semantic",
+          "text": "注意动词和方向或对象，整句是 Stand up quickly.",
+          "evidence_spans": [
+            {
+              "turn_id": "l0_primary-2",
+              "speaker_id": "alice",
+              "start_ms": 2033,
+              "end_ms": 3179,
+              "quote": "Stand up quickly."
+            }
+          ]
+        },
+        {
+          "item_id": "action_3",
+          "type": "semantic",
+          "text": "注意动词和方向或对象，整句是 Open the window.",
+          "evidence_spans": [
+            {
+              "turn_id": "l0_primary-3",
+              "speaker_id": "alice",
+              "start_ms": 3529,
+              "end_ms": 4353,
+              "quote": "Open the window."
+            }
+          ]
+        },
+        {
+          "item_id": "action_4",
+          "type": "semantic",
+          "text": "注意动词和方向或对象，整句是 Close the door.",
+          "evidence_spans": [
+            {
+              "turn_id": "l0_primary-4",
+              "speaker_id": "alice",
+              "start_ms": 4703,
+              "end_ms": 5533,
+              "quote": "Close the door."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "real_libri_5f6a5eab6272de2ee540_blind",
+      "version": 1,
+      "clip_id": "real_libri_5f6a5eab6272de2ee540",
+      "stage_role": "blind",
+      "speaker_group": "260",
+      "is_holdout_speaker": false,
+      "prompt": "完整听真人原声，再完成辨听。",
+      "response_type": "transcript_gap",
+      "created_at": "2026-12-09T02:35:40.785286+00:00",
+      "point_ids": [
+        "real_librispeech_core_skill_0",
+        "real_librispeech_core_skill_2"
+      ],
+      "items": [
+        {
+          "id": "gap_1",
+          "response_type": "transcript_gap",
+          "prompt": "The horizon seems ____ distant",
+          "answer": "extremely",
+          "explanation": "结合前后文听清缺失词，回听原句核对。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_5f6a5eab6272de2ee540_1",
+              "speaker_id": "260",
+              "start_ms": 0,
+              "end_ms": 3070,
+              "quote": "The horizon seems extremely distant"
+            }
+          ]
+        }
+      ],
+      "rubric": {
+        "pass_threshold": 1.0,
+        "items": [
+          {
+            "id": "gap_1",
+            "answer": "extremely",
+            "explanation": "结合前后文听清缺失词，回听原句核对。",
+            "evidence_spans": [
+              {
+                "turn_id": "real_libri_5f6a5eab6272de2ee540_1",
+                "speaker_id": "260",
+                "start_ms": 0,
+                "end_ms": 3070,
+                "quote": "The horizon seems extremely distant"
+              }
+            ]
+          }
+        ]
+      },
+      "playback_policy": {
+        "initial_speed": 1.0,
+        "captions_default": false,
+        "hints_default": false,
+        "require_full_first_play": true,
+        "markers_enabled": true,
+        "recovery_steps": [
+          "marker_review",
+          "semantic",
+          "acoustic",
+          "evidence_span",
+          "relisten_without_text"
+        ]
+      },
+      "hints": [
+        {
+          "item_id": "gap_1",
+          "type": "semantic",
+          "text": "先根据句子上下文判断缺词或说话人的衔接。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_5f6a5eab6272de2ee540_1",
+              "speaker_id": "260",
+              "start_ms": 0,
+              "end_ms": 3070,
+              "quote": "The horizon seems extremely distant"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_1",
+          "type": "acoustic",
+          "text": "注意词重音、弱读和相邻词边界，区分重叠声线。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_5f6a5eab6272de2ee540_1",
+              "speaker_id": "260",
+              "start_ms": 0,
+              "end_ms": 3070,
+              "quote": "The horizon seems extremely distant"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_1",
+          "type": "evidence_span",
+          "text": "回听证据话轮，再关字回听整句。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_5f6a5eab6272de2ee540_1",
+              "speaker_id": "260",
+              "start_ms": 0,
+              "end_ms": 3070,
+              "quote": "The horizon seems extremely distant"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "real_libri_747815d672140936e580_blind",
+      "version": 1,
+      "clip_id": "real_libri_747815d672140936e580",
+      "stage_role": "blind",
+      "speaker_group": "1995",
+      "is_holdout_speaker": false,
+      "prompt": "完整听真人原声，再完成辨听。",
+      "response_type": "transcript_gap",
+      "created_at": "2026-12-09T02:35:40.785286+00:00",
+      "point_ids": [
+        "real_librispeech_core_skill_0",
+        "real_librispeech_core_skill_2"
+      ],
+      "items": [
+        {
+          "id": "gap_1",
+          "response_type": "transcript_gap",
+          "prompt": "Been ____ up tooms county",
+          "answer": "looking",
+          "explanation": "结合前后文听清缺失词，回听原句核对。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_747815d672140936e580_1",
+              "speaker_id": "1995",
+              "start_ms": 0,
+              "end_ms": 2455,
+              "quote": "Been looking up tooms county"
+            }
+          ]
+        }
+      ],
+      "rubric": {
+        "pass_threshold": 1.0,
+        "items": [
+          {
+            "id": "gap_1",
+            "answer": "looking",
+            "explanation": "结合前后文听清缺失词，回听原句核对。",
+            "evidence_spans": [
+              {
+                "turn_id": "real_libri_747815d672140936e580_1",
+                "speaker_id": "1995",
+                "start_ms": 0,
+                "end_ms": 2455,
+                "quote": "Been looking up tooms county"
+              }
+            ]
+          }
+        ]
+      },
+      "playback_policy": {
+        "initial_speed": 1.0,
+        "captions_default": false,
+        "hints_default": false,
+        "require_full_first_play": true,
+        "markers_enabled": true,
+        "recovery_steps": [
+          "marker_review",
+          "semantic",
+          "acoustic",
+          "evidence_span",
+          "relisten_without_text"
+        ]
+      },
+      "hints": [
+        {
+          "item_id": "gap_1",
+          "type": "semantic",
+          "text": "先根据句子上下文判断缺词或说话人的衔接。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_747815d672140936e580_1",
+              "speaker_id": "1995",
+              "start_ms": 0,
+              "end_ms": 2455,
+              "quote": "Been looking up tooms county"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_1",
+          "type": "acoustic",
+          "text": "注意词重音、弱读和相邻词边界，区分重叠声线。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_747815d672140936e580_1",
+              "speaker_id": "1995",
+              "start_ms": 0,
+              "end_ms": 2455,
+              "quote": "Been looking up tooms county"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_1",
+          "type": "evidence_span",
+          "text": "回听证据话轮，再关字回听整句。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_747815d672140936e580_1",
+              "speaker_id": "1995",
+              "start_ms": 0,
+              "end_ms": 2455,
+              "quote": "Been looking up tooms county"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "real_libri_ea47ecfde3a7d169a8cf_warmup",
+      "version": 1,
+      "clip_id": "real_libri_ea47ecfde3a7d169a8cf",
+      "stage_role": "warmup",
+      "speaker_group": "7902",
+      "is_holdout_speaker": true,
+      "prompt": "完整听真人原声，再完成辨听。",
+      "response_type": "transcript_gap",
+      "created_at": "2026-12-09T02:35:40.785286+00:00",
+      "point_ids": [
+        "real_librispeech_core_skill_0",
+        "real_librispeech_core_skill_2"
+      ],
+      "items": [
+        {
+          "id": "gap_1",
+          "response_type": "transcript_gap",
+          "prompt": "I am from the ____ lying off the coast",
+          "answer": "cutter",
+          "explanation": "结合前后文听清缺失词，回听原句核对。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_ea47ecfde3a7d169a8cf_1",
+              "speaker_id": "7902",
+              "start_ms": 0,
+              "end_ms": 2095,
+              "quote": "I am from the cutter lying off the coast"
+            }
+          ]
+        }
+      ],
+      "rubric": {
+        "pass_threshold": 1.0,
+        "items": [
+          {
+            "id": "gap_1",
+            "answer": "cutter",
+            "explanation": "结合前后文听清缺失词，回听原句核对。",
+            "evidence_spans": [
+              {
+                "turn_id": "real_libri_ea47ecfde3a7d169a8cf_1",
+                "speaker_id": "7902",
+                "start_ms": 0,
+                "end_ms": 2095,
+                "quote": "I am from the cutter lying off the coast"
+              }
+            ]
+          }
+        ]
+      },
+      "playback_policy": {
+        "initial_speed": 1.0,
+        "captions_default": false,
+        "hints_default": false,
+        "require_full_first_play": true,
+        "markers_enabled": true,
+        "recovery_steps": [
+          "marker_review",
+          "semantic",
+          "acoustic",
+          "evidence_span",
+          "relisten_without_text"
+        ]
+      },
+      "hints": [
+        {
+          "item_id": "gap_1",
+          "type": "semantic",
+          "text": "先根据句子上下文判断缺词或说话人的衔接。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_ea47ecfde3a7d169a8cf_1",
+              "speaker_id": "7902",
+              "start_ms": 0,
+              "end_ms": 2095,
+              "quote": "I am from the cutter lying off the coast"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_1",
+          "type": "acoustic",
+          "text": "注意词重音、弱读和相邻词边界，区分重叠声线。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_ea47ecfde3a7d169a8cf_1",
+              "speaker_id": "7902",
+              "start_ms": 0,
+              "end_ms": 2095,
+              "quote": "I am from the cutter lying off the coast"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_1",
+          "type": "evidence_span",
+          "text": "回听证据话轮，再关字回听整句。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_ea47ecfde3a7d169a8cf_1",
+              "speaker_id": "7902",
+              "start_ms": 0,
+              "end_ms": 2095,
+              "quote": "I am from the cutter lying off the coast"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "real_libri_fc77374eb62e247436e4_blind",
+      "version": 1,
+      "clip_id": "real_libri_fc77374eb62e247436e4",
+      "stage_role": "blind",
+      "speaker_group": "2094",
+      "is_holdout_speaker": false,
+      "prompt": "完整听真人原声，再完成辨听。",
+      "response_type": "transcript_gap",
+      "created_at": "2026-12-09T02:35:40.785286+00:00",
+      "point_ids": [
+        "real_librispeech_core_skill_0",
+        "real_librispeech_core_skill_2"
+      ],
+      "items": [
+        {
+          "id": "gap_1",
+          "response_type": "transcript_gap",
+          "prompt": "I didn't preach without ____",
+          "answer": "direction",
+          "explanation": "结合前后文听清缺失词，回听原句核对。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_fc77374eb62e247436e4_1",
+              "speaker_id": "2094",
+              "start_ms": 0,
+              "end_ms": 2385,
+              "quote": "I didn't preach without direction"
+            }
+          ]
+        }
+      ],
+      "rubric": {
+        "pass_threshold": 1.0,
+        "items": [
+          {
+            "id": "gap_1",
+            "answer": "direction",
+            "explanation": "结合前后文听清缺失词，回听原句核对。",
+            "evidence_spans": [
+              {
+                "turn_id": "real_libri_fc77374eb62e247436e4_1",
+                "speaker_id": "2094",
+                "start_ms": 0,
+                "end_ms": 2385,
+                "quote": "I didn't preach without direction"
+              }
+            ]
+          }
+        ]
+      },
+      "playback_policy": {
+        "initial_speed": 1.0,
+        "captions_default": false,
+        "hints_default": false,
+        "require_full_first_play": true,
+        "markers_enabled": true,
+        "recovery_steps": [
+          "marker_review",
+          "semantic",
+          "acoustic",
+          "evidence_span",
+          "relisten_without_text"
+        ]
+      },
+      "hints": [
+        {
+          "item_id": "gap_1",
+          "type": "semantic",
+          "text": "先根据句子上下文判断缺词或说话人的衔接。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_fc77374eb62e247436e4_1",
+              "speaker_id": "2094",
+              "start_ms": 0,
+              "end_ms": 2385,
+              "quote": "I didn't preach without direction"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_1",
+          "type": "acoustic",
+          "text": "注意词重音、弱读和相邻词边界，区分重叠声线。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_fc77374eb62e247436e4_1",
+              "speaker_id": "2094",
+              "start_ms": 0,
+              "end_ms": 2385,
+              "quote": "I didn't preach without direction"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_1",
+          "type": "evidence_span",
+          "text": "回听证据话轮，再关字回听整句。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_fc77374eb62e247436e4_1",
+              "speaker_id": "2094",
+              "start_ms": 0,
+              "end_ms": 2385,
+              "quote": "I didn't preach without direction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "real_libri_4ada06f0d55004d27d35_holdout",
+      "version": 1,
+      "clip_id": "real_libri_4ada06f0d55004d27d35",
+      "stage_role": "holdout",
+      "speaker_group": "7018",
+      "is_holdout_speaker": true,
+      "prompt": "完整听真人原声，再完成辨听。",
+      "response_type": "transcript_gap",
+      "created_at": "2026-12-09T02:35:40.785805+00:00",
+      "point_ids": [
+        "real_librispeech_core_skill_0",
+        "real_librispeech_core_skill_2"
+      ],
+      "items": [
+        {
+          "id": "gap_1",
+          "response_type": "transcript_gap",
+          "prompt": "Then I took up a great stone from among the trees and coming up to him smote him ____ on the head with all my might and crushed in his skull as he lay dead drunk",
+          "answer": "therewith",
+          "explanation": "结合前后文听清缺失词，回听原句核对。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_4ada06f0d55004d27d35_1",
+              "speaker_id": "7018",
+              "start_ms": 0,
+              "end_ms": 10730,
+              "quote": "Then I took up a great stone from among the trees and coming up to him smote him therewith on the head with all my might and crushed in his skull as he lay dead drunk"
+            }
+          ]
+        }
+      ],
+      "rubric": {
+        "pass_threshold": 1.0,
+        "items": [
+          {
+            "id": "gap_1",
+            "answer": "therewith",
+            "explanation": "结合前后文听清缺失词，回听原句核对。",
+            "evidence_spans": [
+              {
+                "turn_id": "real_libri_4ada06f0d55004d27d35_1",
+                "speaker_id": "7018",
+                "start_ms": 0,
+                "end_ms": 10730,
+                "quote": "Then I took up a great stone from among the trees and coming up to him smote him therewith on the head with all my might and crushed in his skull as he lay dead drunk"
+              }
+            ]
+          }
+        ]
+      },
+      "playback_policy": {
+        "initial_speed": 1.0,
+        "captions_default": false,
+        "hints_default": false,
+        "require_full_first_play": true,
+        "markers_enabled": true,
+        "recovery_steps": [
+          "marker_review",
+          "semantic",
+          "acoustic",
+          "evidence_span",
+          "relisten_without_text"
+        ]
+      },
+      "hints": [
+        {
+          "item_id": "gap_1",
+          "type": "semantic",
+          "text": "先根据句子上下文判断缺词或说话人的衔接。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_4ada06f0d55004d27d35_1",
+              "speaker_id": "7018",
+              "start_ms": 0,
+              "end_ms": 10730,
+              "quote": "Then I took up a great stone from among the trees and coming up to him smote him therewith on the head with all my might and crushed in his skull as he lay dead drunk"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_1",
+          "type": "acoustic",
+          "text": "注意词重音、弱读和相邻词边界，区分重叠声线。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_4ada06f0d55004d27d35_1",
+              "speaker_id": "7018",
+              "start_ms": 0,
+              "end_ms": 10730,
+              "quote": "Then I took up a great stone from among the trees and coming up to him smote him therewith on the head with all my might and crushed in his skull as he lay dead drunk"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_1",
+          "type": "evidence_span",
+          "text": "回听证据话轮，再关字回听整句。",
+          "evidence_spans": [
+            {
+              "turn_id": "real_libri_4ada06f0d55004d27d35_1",
+              "speaker_id": "7018",
+              "start_ms": 0,
+              "end_ms": 10730,
+              "quote": "Then I took up a great stone from among the trees and coming up to him smote him therewith on the head with all my might and crushed in his skull as he lay dead drunk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "real_ami_EN2002a_ihm_blind",
+      "version": 1,
+      "clip_id": "real_ami_EN2002a_ihm",
+      "stage_role": "blind",
+      "speaker_group": "MEE073+FEO072+MEE071+FEO070",
+      "is_holdout_speaker": false,
+      "prompt": "完整听真人原声，再完成辨听。",
+      "response_type": "structured_multi_item",
+      "created_at": "2026-12-09T02:48:01.927008+00:00",
+      "point_ids": [
+        "real_ami_meeting_skill_1",
+        "real_ami_meeting_skill_2",
+        "real_ami_meeting_skill_3"
+      ],
+      "items": [
+        {
+          "id": "speaker_1",
+          "prompt": "第 1 条发言来自谁？",
+          "response_type": "single_choice",
+          "answer": "MEE073",
+          "options": [
+            {
+              "id": "MEE073",
+              "label": "MEE073"
+            },
+            {
+              "id": "FEO072",
+              "label": "FEO072"
+            },
+            {
+              "id": "MEE071",
+              "label": "MEE071"
+            },
+            {
+              "id": "FEO070",
+              "label": "FEO070"
+            }
+          ],
+          "explanation": "对照声线及相邻发言，核对发言者。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "MEE073",
+              "start_ms": 0,
+              "end_ms": 990,
+              "quote": "Actually"
+            }
+          ]
+        },
+        {
+          "id": "speaker_2",
+          "prompt": "第 2 条发言来自谁？",
+          "response_type": "single_choice",
+          "answer": "FEO072",
+          "options": [
+            {
+              "id": "MEE073",
+              "label": "MEE073"
+            },
+            {
+              "id": "FEO072",
+              "label": "FEO072"
+            },
+            {
+              "id": "MEE071",
+              "label": "MEE071"
+            },
+            {
+              "id": "FEO070",
+              "label": "FEO070"
+            }
+          ],
+          "explanation": "对照声线及相邻发言，核对发言者。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_002",
+              "speaker_id": "FEO072",
+              "start_ms": 180,
+              "end_ms": 2590,
+              "quote": "It'd nice to have it inconnec interconnected like"
+            }
+          ]
+        },
+        {
+          "id": "speaker_3",
+          "prompt": "第 3 条发言来自谁？",
+          "response_type": "single_choice",
+          "answer": "MEE073",
+          "options": [
+            {
+              "id": "MEE073",
+              "label": "MEE073"
+            },
+            {
+              "id": "FEO072",
+              "label": "FEO072"
+            },
+            {
+              "id": "MEE071",
+              "label": "MEE071"
+            },
+            {
+              "id": "FEO070",
+              "label": "FEO070"
+            }
+          ],
+          "explanation": "对照声线及相邻发言，核对发言者。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_003",
+              "speaker_id": "MEE073",
+              "start_ms": 1910,
+              "end_ms": 4880,
+              "quote": "Yeah but maybe tie that in with dialogue acts or something as well"
+            }
+          ]
+        },
+        {
+          "id": "speaker_4",
+          "prompt": "第 4 条发言来自谁？",
+          "response_type": "single_choice",
+          "answer": "MEE073",
+          "options": [
+            {
+              "id": "MEE073",
+              "label": "MEE073"
+            },
+            {
+              "id": "FEO072",
+              "label": "FEO072"
+            },
+            {
+              "id": "MEE071",
+              "label": "MEE071"
+            },
+            {
+              "id": "FEO070",
+              "label": "FEO070"
+            }
+          ],
+          "explanation": "对照声线及相邻发言，核对发言者。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_004",
+              "speaker_id": "MEE073",
+              "start_ms": 4880,
+              "end_ms": 7540,
+              "quote": "I mean speaker characterisation tied into I don't know"
+            }
+          ]
+        },
+        {
+          "id": "gap_1",
+          "response_type": "transcript_gap",
+          "prompt": "____",
+          "answer": "Actually",
+          "explanation": "结合前后文听清缺失词，回听原句核对。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "MEE073",
+              "start_ms": 0,
+              "end_ms": 990,
+              "quote": "Actually"
+            }
+          ]
+        },
+        {
+          "id": "gap_2",
+          "response_type": "transcript_gap",
+          "prompt": "It'd nice to have it inconnec ____ like",
+          "answer": "interconnected",
+          "explanation": "结合前后文听清缺失词，回听原句核对。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_002",
+              "speaker_id": "FEO072",
+              "start_ms": 180,
+              "end_ms": 2590,
+              "quote": "It'd nice to have it inconnec interconnected like"
+            }
+          ]
+        },
+        {
+          "id": "interaction",
+          "response_type": "single_choice",
+          "prompt": "哪条发言中出现了互动线索「Actually」？",
+          "answer": "turn_001",
+          "options": [
+            {
+              "id": "turn_001",
+              "label": "Actually"
+            },
+            {
+              "id": "turn_002",
+              "label": "It'd nice to have it inconnec interconnected like"
+            },
+            {
+              "id": "turn_003",
+              "label": "Yeah but maybe tie that in with dialogue acts or something as well"
+            }
+          ],
+          "explanation": "回听该话轮及相邻发言，核对语气、转折或澄清线索。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "MEE073",
+              "start_ms": 0,
+              "end_ms": 990,
+              "quote": "Actually"
+            }
+          ]
+        }
+      ],
+      "rubric": {
+        "pass_threshold": 1.0,
+        "items": [
+          {
+            "id": "speaker_1",
+            "answer": "MEE073",
+            "explanation": "对照声线及相邻发言，核对发言者。",
+            "evidence_spans": [
+              {
+                "turn_id": "turn_001",
+                "speaker_id": "MEE073",
+                "start_ms": 0,
+                "end_ms": 990,
+                "quote": "Actually"
+              }
+            ]
+          },
+          {
+            "id": "speaker_2",
+            "answer": "FEO072",
+            "explanation": "对照声线及相邻发言，核对发言者。",
+            "evidence_spans": [
+              {
+                "turn_id": "turn_002",
+                "speaker_id": "FEO072",
+                "start_ms": 180,
+                "end_ms": 2590,
+                "quote": "It'd nice to have it inconnec interconnected like"
+              }
+            ]
+          },
+          {
+            "id": "speaker_3",
+            "answer": "MEE073",
+            "explanation": "对照声线及相邻发言，核对发言者。",
+            "evidence_spans": [
+              {
+                "turn_id": "turn_003",
+                "speaker_id": "MEE073",
+                "start_ms": 1910,
+                "end_ms": 4880,
+                "quote": "Yeah but maybe tie that in with dialogue acts or something as well"
+              }
+            ]
+          },
+          {
+            "id": "speaker_4",
+            "answer": "MEE073",
+            "explanation": "对照声线及相邻发言，核对发言者。",
+            "evidence_spans": [
+              {
+                "turn_id": "turn_004",
+                "speaker_id": "MEE073",
+                "start_ms": 4880,
+                "end_ms": 7540,
+                "quote": "I mean speaker characterisation tied into I don't know"
+              }
+            ]
+          },
+          {
+            "id": "gap_1",
+            "answer": "Actually",
+            "explanation": "结合前后文听清缺失词，回听原句核对。",
+            "evidence_spans": [
+              {
+                "turn_id": "turn_001",
+                "speaker_id": "MEE073",
+                "start_ms": 0,
+                "end_ms": 990,
+                "quote": "Actually"
+              }
+            ]
+          },
+          {
+            "id": "gap_2",
+            "answer": "interconnected",
+            "explanation": "结合前后文听清缺失词，回听原句核对。",
+            "evidence_spans": [
+              {
+                "turn_id": "turn_002",
+                "speaker_id": "FEO072",
+                "start_ms": 180,
+                "end_ms": 2590,
+                "quote": "It'd nice to have it inconnec interconnected like"
+              }
+            ]
+          },
+          {
+            "id": "interaction",
+            "answer": "turn_001",
+            "explanation": "回听该话轮及相邻发言，核对语气、转折或澄清线索。",
+            "evidence_spans": [
+              {
+                "turn_id": "turn_001",
+                "speaker_id": "MEE073",
+                "start_ms": 0,
+                "end_ms": 990,
+                "quote": "Actually"
+              }
+            ]
+          }
+        ]
+      },
+      "playback_policy": {
+        "initial_speed": 1.0,
+        "captions_default": false,
+        "hints_default": false,
+        "require_full_first_play": true,
+        "markers_enabled": true,
+        "recovery_steps": [
+          "marker_review",
+          "semantic",
+          "acoustic",
+          "evidence_span",
+          "relisten_without_text"
+        ]
+      },
+      "hints": [
+        {
+          "item_id": "speaker_1",
+          "type": "semantic",
+          "text": "先根据句子上下文判断缺词或说话人的衔接。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "MEE073",
+              "start_ms": 0,
+              "end_ms": 990,
+              "quote": "Actually"
+            }
+          ]
+        },
+        {
+          "item_id": "speaker_1",
+          "type": "acoustic",
+          "text": "注意词重音、弱读和相邻词边界，区分重叠声线。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "MEE073",
+              "start_ms": 0,
+              "end_ms": 990,
+              "quote": "Actually"
+            }
+          ]
+        },
+        {
+          "item_id": "speaker_1",
+          "type": "evidence_span",
+          "text": "回听证据话轮，再关字回听整句。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "MEE073",
+              "start_ms": 0,
+              "end_ms": 990,
+              "quote": "Actually"
+            }
+          ]
+        },
+        {
+          "item_id": "speaker_2",
+          "type": "semantic",
+          "text": "先根据句子上下文判断缺词或说话人的衔接。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_002",
+              "speaker_id": "FEO072",
+              "start_ms": 180,
+              "end_ms": 2590,
+              "quote": "It'd nice to have it inconnec interconnected like"
+            }
+          ]
+        },
+        {
+          "item_id": "speaker_2",
+          "type": "acoustic",
+          "text": "注意词重音、弱读和相邻词边界，区分重叠声线。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_002",
+              "speaker_id": "FEO072",
+              "start_ms": 180,
+              "end_ms": 2590,
+              "quote": "It'd nice to have it inconnec interconnected like"
+            }
+          ]
+        },
+        {
+          "item_id": "speaker_2",
+          "type": "evidence_span",
+          "text": "回听证据话轮，再关字回听整句。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_002",
+              "speaker_id": "FEO072",
+              "start_ms": 180,
+              "end_ms": 2590,
+              "quote": "It'd nice to have it inconnec interconnected like"
+            }
+          ]
+        },
+        {
+          "item_id": "speaker_3",
+          "type": "semantic",
+          "text": "先根据句子上下文判断缺词或说话人的衔接。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_003",
+              "speaker_id": "MEE073",
+              "start_ms": 1910,
+              "end_ms": 4880,
+              "quote": "Yeah but maybe tie that in with dialogue acts or something as well"
+            }
+          ]
+        },
+        {
+          "item_id": "speaker_3",
+          "type": "acoustic",
+          "text": "注意词重音、弱读和相邻词边界，区分重叠声线。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_003",
+              "speaker_id": "MEE073",
+              "start_ms": 1910,
+              "end_ms": 4880,
+              "quote": "Yeah but maybe tie that in with dialogue acts or something as well"
+            }
+          ]
+        },
+        {
+          "item_id": "speaker_3",
+          "type": "evidence_span",
+          "text": "回听证据话轮，再关字回听整句。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_003",
+              "speaker_id": "MEE073",
+              "start_ms": 1910,
+              "end_ms": 4880,
+              "quote": "Yeah but maybe tie that in with dialogue acts or something as well"
+            }
+          ]
+        },
+        {
+          "item_id": "speaker_4",
+          "type": "semantic",
+          "text": "先根据句子上下文判断缺词或说话人的衔接。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_004",
+              "speaker_id": "MEE073",
+              "start_ms": 4880,
+              "end_ms": 7540,
+              "quote": "I mean speaker characterisation tied into I don't know"
+            }
+          ]
+        },
+        {
+          "item_id": "speaker_4",
+          "type": "acoustic",
+          "text": "注意词重音、弱读和相邻词边界，区分重叠声线。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_004",
+              "speaker_id": "MEE073",
+              "start_ms": 4880,
+              "end_ms": 7540,
+              "quote": "I mean speaker characterisation tied into I don't know"
+            }
+          ]
+        },
+        {
+          "item_id": "speaker_4",
+          "type": "evidence_span",
+          "text": "回听证据话轮，再关字回听整句。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_004",
+              "speaker_id": "MEE073",
+              "start_ms": 4880,
+              "end_ms": 7540,
+              "quote": "I mean speaker characterisation tied into I don't know"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_1",
+          "type": "semantic",
+          "text": "先根据句子上下文判断缺词或说话人的衔接。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "MEE073",
+              "start_ms": 0,
+              "end_ms": 990,
+              "quote": "Actually"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_1",
+          "type": "acoustic",
+          "text": "注意词重音、弱读和相邻词边界，区分重叠声线。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "MEE073",
+              "start_ms": 0,
+              "end_ms": 990,
+              "quote": "Actually"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_1",
+          "type": "evidence_span",
+          "text": "回听证据话轮，再关字回听整句。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "MEE073",
+              "start_ms": 0,
+              "end_ms": 990,
+              "quote": "Actually"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_2",
+          "type": "semantic",
+          "text": "先根据句子上下文判断缺词或说话人的衔接。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_002",
+              "speaker_id": "FEO072",
+              "start_ms": 180,
+              "end_ms": 2590,
+              "quote": "It'd nice to have it inconnec interconnected like"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_2",
+          "type": "acoustic",
+          "text": "注意词重音、弱读和相邻词边界，区分重叠声线。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_002",
+              "speaker_id": "FEO072",
+              "start_ms": 180,
+              "end_ms": 2590,
+              "quote": "It'd nice to have it inconnec interconnected like"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_2",
+          "type": "evidence_span",
+          "text": "回听证据话轮，再关字回听整句。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_002",
+              "speaker_id": "FEO072",
+              "start_ms": 180,
+              "end_ms": 2590,
+              "quote": "It'd nice to have it inconnec interconnected like"
+            }
+          ]
+        },
+        {
+          "item_id": "interaction",
+          "type": "semantic",
+          "text": "先根据句子上下文判断缺词或说话人的衔接。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "MEE073",
+              "start_ms": 0,
+              "end_ms": 990,
+              "quote": "Actually"
+            }
+          ]
+        },
+        {
+          "item_id": "interaction",
+          "type": "acoustic",
+          "text": "注意词重音、弱读和相邻词边界，区分重叠声线。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "MEE073",
+              "start_ms": 0,
+              "end_ms": 990,
+              "quote": "Actually"
+            }
+          ]
+        },
+        {
+          "item_id": "interaction",
+          "type": "evidence_span",
+          "text": "回听证据话轮，再关字回听整句。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "MEE073",
+              "start_ms": 0,
+              "end_ms": 990,
+              "quote": "Actually"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "real_ami_EN2002a_sdm_holdout_warmup_warmup",
+      "version": 1,
+      "clip_id": "real_ami_EN2002a_sdm_holdout_warmup",
+      "stage_role": "warmup",
+      "speaker_group": "FEO072+MEE073",
+      "is_holdout_speaker": true,
+      "prompt": "完整听真人原声，再完成辨听。",
+      "response_type": "single_choice",
+      "created_at": "2026-12-09T02:48:01.927008+00:00",
+      "point_ids": [
+        "real_ami_meeting_skill_1",
+        "real_ami_meeting_skill_2",
+        "real_ami_meeting_skill_3"
+      ],
+      "items": [
+        {
+          "id": "speaker_1",
+          "prompt": "第 1 条发言来自谁？",
+          "response_type": "single_choice",
+          "answer": "FEO072",
+          "options": [
+            {
+              "id": "MEE073",
+              "label": "MEE073"
+            },
+            {
+              "id": "FEO072",
+              "label": "FEO072"
+            },
+            {
+              "id": "MEE071",
+              "label": "MEE071"
+            },
+            {
+              "id": "FEO070",
+              "label": "FEO070"
+            }
+          ],
+          "explanation": "对照声线及相邻发言，核对发言者。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "FEO072",
+              "start_ms": 0,
+              "end_ms": 2750,
+              "quote": "Two or three maybe but yeah"
+            }
+          ]
+        }
+      ],
+      "rubric": {
+        "pass_threshold": 1.0,
+        "items": [
+          {
+            "id": "speaker_1",
+            "answer": "FEO072",
+            "explanation": "对照声线及相邻发言，核对发言者。",
+            "evidence_spans": [
+              {
+                "turn_id": "turn_001",
+                "speaker_id": "FEO072",
+                "start_ms": 0,
+                "end_ms": 2750,
+                "quote": "Two or three maybe but yeah"
+              }
+            ]
+          }
+        ]
+      },
+      "playback_policy": {
+        "initial_speed": 1.0,
+        "captions_default": false,
+        "hints_default": false,
+        "require_full_first_play": true,
+        "markers_enabled": true,
+        "recovery_steps": [
+          "marker_review",
+          "semantic",
+          "acoustic",
+          "evidence_span",
+          "relisten_without_text"
+        ]
+      },
+      "hints": [
+        {
+          "item_id": "speaker_1",
+          "type": "semantic",
+          "text": "先根据句子上下文判断缺词或说话人的衔接。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "FEO072",
+              "start_ms": 0,
+              "end_ms": 2750,
+              "quote": "Two or three maybe but yeah"
+            }
+          ]
+        },
+        {
+          "item_id": "speaker_1",
+          "type": "acoustic",
+          "text": "注意词重音、弱读和相邻词边界，区分重叠声线。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "FEO072",
+              "start_ms": 0,
+              "end_ms": 2750,
+              "quote": "Two or three maybe but yeah"
+            }
+          ]
+        },
+        {
+          "item_id": "speaker_1",
+          "type": "evidence_span",
+          "text": "回听证据话轮，再关字回听整句。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_001",
+              "speaker_id": "FEO072",
+              "start_ms": 0,
+              "end_ms": 2750,
+              "quote": "Two or three maybe but yeah"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "real_ami_EN2002a_sdm_holdout_holdout",
+      "version": 1,
+      "clip_id": "real_ami_EN2002a_sdm_holdout",
+      "stage_role": "holdout",
+      "speaker_group": "FEO072+MEE073+MEE071",
+      "is_holdout_speaker": true,
+      "prompt": "完整听真人原声，再完成辨听。",
+      "response_type": "transcript_gap",
+      "created_at": "2026-12-09T02:48:01.928019+00:00",
+      "point_ids": [
+        "real_ami_meeting_skill_1",
+        "real_ami_meeting_skill_2",
+        "real_ami_meeting_skill_3"
+      ],
+      "items": [
+        {
+          "id": "gap_1",
+          "response_type": "transcript_gap",
+          "prompt": "You open the window you read through it you might click on you know close it again ____ away",
+          "answer": "straight",
+          "explanation": "结合前后文听清缺失词，回听原句核对。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_005",
+              "speaker_id": "FEO072",
+              "start_ms": 8680,
+              "end_ms": 13820,
+              "quote": "You open the window you read through it you might click on you know close it again straight away"
+            }
+          ]
+        },
+        {
+          "id": "gap_2",
+          "response_type": "transcript_gap",
+          "prompt": "____",
+          "answer": "Yeah",
+          "explanation": "结合前后文听清缺失词，回听原句核对。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_006",
+              "speaker_id": "MEE071",
+              "start_ms": 13500,
+              "end_ms": 14460,
+              "quote": "Yeah"
+            }
+          ]
+        },
+        {
+          "id": "gap_3",
+          "response_type": "transcript_gap",
+          "prompt": "But it'd be good to have it ____",
+          "answer": "there",
+          "explanation": "结合前后文听清缺失词，回听原句核对。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_007",
+              "speaker_id": "FEO072",
+              "start_ms": 13820,
+              "end_ms": 15120,
+              "quote": "But it'd be good to have it there"
+            }
+          ]
+        },
+        {
+          "id": "gap_4",
+          "response_type": "transcript_gap",
+          "prompt": "____ true",
+          "answer": "Yeah",
+          "explanation": "结合前后文听清缺失词，回听原句核对。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_008",
+              "speaker_id": "MEE073",
+              "start_ms": 13870,
+              "end_ms": 14560,
+              "quote": "Yeah true"
+            }
+          ]
+        }
+      ],
+      "rubric": {
+        "pass_threshold": 1.0,
+        "items": [
+          {
+            "id": "gap_1",
+            "answer": "straight",
+            "explanation": "结合前后文听清缺失词，回听原句核对。",
+            "evidence_spans": [
+              {
+                "turn_id": "turn_005",
+                "speaker_id": "FEO072",
+                "start_ms": 8680,
+                "end_ms": 13820,
+                "quote": "You open the window you read through it you might click on you know close it again straight away"
+              }
+            ]
+          },
+          {
+            "id": "gap_2",
+            "answer": "Yeah",
+            "explanation": "结合前后文听清缺失词，回听原句核对。",
+            "evidence_spans": [
+              {
+                "turn_id": "turn_006",
+                "speaker_id": "MEE071",
+                "start_ms": 13500,
+                "end_ms": 14460,
+                "quote": "Yeah"
+              }
+            ]
+          },
+          {
+            "id": "gap_3",
+            "answer": "there",
+            "explanation": "结合前后文听清缺失词，回听原句核对。",
+            "evidence_spans": [
+              {
+                "turn_id": "turn_007",
+                "speaker_id": "FEO072",
+                "start_ms": 13820,
+                "end_ms": 15120,
+                "quote": "But it'd be good to have it there"
+              }
+            ]
+          },
+          {
+            "id": "gap_4",
+            "answer": "Yeah",
+            "explanation": "结合前后文听清缺失词，回听原句核对。",
+            "evidence_spans": [
+              {
+                "turn_id": "turn_008",
+                "speaker_id": "MEE073",
+                "start_ms": 13870,
+                "end_ms": 14560,
+                "quote": "Yeah true"
+              }
+            ]
+          }
+        ]
+      },
+      "playback_policy": {
+        "initial_speed": 1.0,
+        "captions_default": false,
+        "hints_default": false,
+        "require_full_first_play": true,
+        "markers_enabled": true,
+        "recovery_steps": [
+          "marker_review",
+          "semantic",
+          "acoustic",
+          "evidence_span",
+          "relisten_without_text"
+        ],
+        "window": {
+          "start_ms": 8680,
+          "end_ms": 15120
+        }
+      },
+      "hints": [
+        {
+          "item_id": "gap_1",
+          "type": "semantic",
+          "text": "先根据句子上下文判断缺词或说话人的衔接。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_005",
+              "speaker_id": "FEO072",
+              "start_ms": 8680,
+              "end_ms": 13820,
+              "quote": "You open the window you read through it you might click on you know close it again straight away"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_1",
+          "type": "acoustic",
+          "text": "注意词重音、弱读和相邻词边界，区分重叠声线。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_005",
+              "speaker_id": "FEO072",
+              "start_ms": 8680,
+              "end_ms": 13820,
+              "quote": "You open the window you read through it you might click on you know close it again straight away"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_1",
+          "type": "evidence_span",
+          "text": "回听证据话轮，再关字回听整句。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_005",
+              "speaker_id": "FEO072",
+              "start_ms": 8680,
+              "end_ms": 13820,
+              "quote": "You open the window you read through it you might click on you know close it again straight away"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_2",
+          "type": "semantic",
+          "text": "先根据句子上下文判断缺词或说话人的衔接。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_006",
+              "speaker_id": "MEE071",
+              "start_ms": 13500,
+              "end_ms": 14460,
+              "quote": "Yeah"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_2",
+          "type": "acoustic",
+          "text": "注意词重音、弱读和相邻词边界，区分重叠声线。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_006",
+              "speaker_id": "MEE071",
+              "start_ms": 13500,
+              "end_ms": 14460,
+              "quote": "Yeah"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_2",
+          "type": "evidence_span",
+          "text": "回听证据话轮，再关字回听整句。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_006",
+              "speaker_id": "MEE071",
+              "start_ms": 13500,
+              "end_ms": 14460,
+              "quote": "Yeah"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_3",
+          "type": "semantic",
+          "text": "先根据句子上下文判断缺词或说话人的衔接。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_007",
+              "speaker_id": "FEO072",
+              "start_ms": 13820,
+              "end_ms": 15120,
+              "quote": "But it'd be good to have it there"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_3",
+          "type": "acoustic",
+          "text": "注意词重音、弱读和相邻词边界，区分重叠声线。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_007",
+              "speaker_id": "FEO072",
+              "start_ms": 13820,
+              "end_ms": 15120,
+              "quote": "But it'd be good to have it there"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_3",
+          "type": "evidence_span",
+          "text": "回听证据话轮，再关字回听整句。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_007",
+              "speaker_id": "FEO072",
+              "start_ms": 13820,
+              "end_ms": 15120,
+              "quote": "But it'd be good to have it there"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_4",
+          "type": "semantic",
+          "text": "先根据句子上下文判断缺词或说话人的衔接。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_008",
+              "speaker_id": "MEE073",
+              "start_ms": 13870,
+              "end_ms": 14560,
+              "quote": "Yeah true"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_4",
+          "type": "acoustic",
+          "text": "注意词重音、弱读和相邻词边界，区分重叠声线。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_008",
+              "speaker_id": "MEE073",
+              "start_ms": 13870,
+              "end_ms": 14560,
+              "quote": "Yeah true"
+            }
+          ]
+        },
+        {
+          "item_id": "gap_4",
+          "type": "evidence_span",
+          "text": "回听证据话轮，再关字回听整句。",
+          "evidence_spans": [
+            {
+              "turn_id": "turn_008",
+              "speaker_id": "MEE073",
+              "start_ms": 13870,
+              "end_ms": 14560,
+              "quote": "Yeah true"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pack_metadata": {
+    "real_librispeech_core": {
+      "title": "真人多声线 · 核心语流包",
+      "level": "core",
+      "description": "CC-BY-4.0 真人朗读句，主练连读弱读，并用 test.other 异声线与声场验收。"
+    },
+    "real_ami_meeting": {
+      "title": "真人多人会议 · AMI 真实讨论包",
+      "level": "advanced",
+      "description": "CC-BY-4.0 真实多人英文会议录音（含重叠抢话）与远场单麦跨声场验收。"
+    },
+    "real_tatoeba": {
+      "title": "真人短句 · Tatoeba CC-BY 包",
+      "level": "core",
+      "description": "经逐条 CC-BY / CC0 授权核验的 Tatoeba 真人短句材料。"
+    },
+    "l0_actions": {
+      "title": "L0 入门包：高频动作指令",
+      "level": "L0",
+      "description": "看动作选指令，换一位说话人复测四组常见动作。"
+    },
+    "core_connected": {
+      "title": "核心连读弱读包",
+      "level": "core",
+      "description": "辨听 could / couldn't、gonna / going to 和 did you，练习从近讲迁移到咖啡馆声场。"
+    },
+    "adv_meeting": {
+      "title": "高阶多人讨论包",
+      "level": "advanced",
+      "description": "跟住三人会议中的抢话、委婉反对和立场反转，再用电话材料验收。"
+    }
+  }
+}

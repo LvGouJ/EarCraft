@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EarCraft</string>
+    <string name="file_chooser_error">无法打开系统文件选择器</string>
+    <string name="export_success">文件已保存</string>
+    <string name="export_error">文件保存失败</string>
+</resources>

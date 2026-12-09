@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f5f0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>EarCraft 1.0</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./l0_svgs.js"></script>
+  <script defer src="./offline_engine.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <div class="brand">
+        <img src="./favicon.svg" alt="" width="43" height="43">
+        <div><span class="brand-name">EarCraft</span> <span class="version">1.0</span><small>英语精听工作台</small></div>
+      </div>
+      <label class="pack-label" for="pack">素材包 <select id="pack" disabled><option>正在加载…</option></select></label>
+      <button id="connect-open" type="button">跨端连接</button>
+      <span id="health" class="connection" role="status">正在连接本机</span>
+    </div>
+    <div class="wrap nav-row">
+      <nav aria-label="主视图">
+        <button type="button" data-view="session" aria-current="page">20分钟闭环</button>
+        <button type="button" data-view="dashboard">严格迁移看板</button>
+        <button type="button" data-view="library">精听题库与复盘</button>
+        <button type="button" data-view="importer">本地导入器</button>
+      </nav>
+      <div class="keys" aria-label="全局快捷键"><span><kbd>Space</kbd> 播/停</span><span><kbd>M</kbd> 标卡点</span><span><kbd>R</kbd> 重播上下文</span><span><kbd>H</kbd> 最小提示</span></div>
+    </div>
+  </header>
+  <main class="wrap">
+    <dialog id="connect-dialog" class="connect-dialog" aria-labelledby="connect-title">
+      <div class="section-row"><h2 id="connect-title">安卓手机与鸿蒙平板连接</h2><form method="dialog"><button aria-label="关闭跨端连接">关闭</button></form></div>
+      <div id="connect-content" class="stack" role="status"></div>
+    </dialog>
+    <div id="notice" class="notice" role="status" hidden></div>
+    <section id="session" aria-label="20分钟闭环">
+      <div class="hero">
+        <div><p id="hero-pack" class="eyebrow"></p><h1>20 分钟精听闭环</h1><p id="hero-detail">正在加载训练计划…</p></div>
+        <div class="hero-metric"><span>北极星 · 严格迁移率</span><strong id="hero-rate">—</strong><small id="hero-fraction">等待训练数据</small></div>
+      </div>
+      <div class="session-grid">
+        <aside id="stage-guide" class="card stage-guide" aria-label="训练进度"></aside>
+        <div id="session-work" class="workbench"></div>
+      </div>
+    </section>
+    <section id="dashboard" aria-label="严格迁移看板" hidden></section>
+    <section id="library" aria-label="精听题库与复盘" hidden></section>
+    <section id="importer" aria-label="本地导入器" hidden>
+      <div class="hero"><div><p class="eyebrow">本地素材</p><h1>本地导入器</h1><p>添加媒体，校准字幕时间轴，再用自己的材料练听力。</p></div></div>
+      <div class="import-grid">
+        <form id="import-form" class="card">
+          <h2>媒体与字幕</h2>
+          <div id="drop-zone" class="drop-zone">
+            <strong>拖放媒体或字幕到这里</strong>
+            <small>WAV / MP3 / M4A / OGG / FLAC / WEBM / MP4 · SRT / VTT</small>
+            <label>选择本地媒体<input id="media-file" type="file" accept="audio/*,video/*,.wav,.mp3,.m4a,.ogg,.flac,.webm,.mp4"></label>
+            <label>选择字幕文件<input id="subtitle-file" type="file" accept=".srt,.vtt"></label>
+            <p id="file-name" class="muted" role="status">尚未选择媒体</p>
+          </div>
+          <audio id="import-preview" controls preload="metadata" hidden></audio>
+          <label>素材标题<input id="import-title" type="text" placeholder="默认使用媒体文件名"></label>
+          <label>字幕文本<textarea id="subtitle-text" rows="6" placeholder="在这里粘贴 SRT / VTT 字幕"></textarea></label>
+          <div class="toolbar">
+            <label>全局偏移（毫秒）<input id="offset" type="number" value="0" step="1" required></label>
+            <button id="parse-subtitles" type="button">预览并应用偏移</button>
+            <button id="draft-transcript" type="button">尝试生成转写草稿</button>
+          </div>
+          <p id="import-status" class="status-line" role="status"></p>
+          <h3>时间微调</h3>
+          <div class="table-scroll"><table class="editor-table">
+            <thead><tr><th scope="col">开始（ms）</th><th scope="col">结束（ms）</th><th scope="col">说话人</th><th scope="col">字幕文本</th><th scope="col">状态</th><th scope="col">预听</th></tr></thead>
+            <tbody id="turn-editor"></tbody>
+          </table></div>
+          <div class="toolbar import-actions">
+            <button id="add-turn" type="button">新增话轮</button>
+            <button id="export-srt" type="button">导出校准后 SRT</button>
+            <label class="check"><input id="auto-task" type="checkbox" checked> 自动生成练习题</label>
+            <button id="commit-import" type="submit" class="primary">保存到本地导入包</button>
+          </div>
+          <div id="import-result" class="result" hidden></div>
+        </form>
+        <aside class="card tools"><h2>本机媒体工具</h2><div id="tool-status" role="status">打开此页时检测本机工具。</div></aside>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "EarCraft 独立应用入口",
+  "main": "",
+  "dependencies": {}
+}

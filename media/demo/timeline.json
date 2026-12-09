@@ -1,0 +1,453 @@
+{
+  "l0_primary": {
+    "script_sha256": "d44e800c7618eef1de9b23776f7a1b5ca64f3a22c73fa1c94408305e1c26247b",
+    "wav_sha256": "ca37460043ec7709b629df86d00bc16c4d8f95386c9a1df740ecf05d7f8204eb",
+    "engine": "windows_sapi",
+    "turns": [
+      {
+        "turn_id": "l0_primary-1",
+        "speaker_id": "alice",
+        "speaker_name": "Alice",
+        "text": "Sit down, please.",
+        "text_status": "verified",
+        "start_ms": 0,
+        "end_ms": 1683
+      },
+      {
+        "turn_id": "l0_primary-2",
+        "speaker_id": "alice",
+        "speaker_name": "Alice",
+        "text": "Stand up quickly.",
+        "text_status": "verified",
+        "start_ms": 2033,
+        "end_ms": 3179
+      },
+      {
+        "turn_id": "l0_primary-3",
+        "speaker_id": "alice",
+        "speaker_name": "Alice",
+        "text": "Open the window.",
+        "text_status": "verified",
+        "start_ms": 3529,
+        "end_ms": 4353
+      },
+      {
+        "turn_id": "l0_primary-4",
+        "speaker_id": "alice",
+        "speaker_name": "Alice",
+        "text": "Close the door.",
+        "text_status": "verified",
+        "start_ms": 4703,
+        "end_ms": 5533
+      }
+    ]
+  },
+  "l0_holdout": {
+    "script_sha256": "b55a649cceced3adfb588974914038019b10f9b096ca4f2e5402089e03ad3fe6",
+    "wav_sha256": "8e7497189f9666bd82cc2658d49829852706c43775449fb6c067257a5aeb9307",
+    "engine": "windows_sapi",
+    "turns": [
+      {
+        "turn_id": "l0_holdout-1",
+        "speaker_id": "ben",
+        "speaker_name": "Ben",
+        "text": "Close the door.",
+        "text_status": "verified",
+        "start_ms": 0,
+        "end_ms": 830
+      },
+      {
+        "turn_id": "l0_holdout-2",
+        "speaker_id": "ben",
+        "speaker_name": "Ben",
+        "text": "Stand up quickly.",
+        "text_status": "verified",
+        "start_ms": 1180,
+        "end_ms": 2326
+      },
+      {
+        "turn_id": "l0_holdout-3",
+        "speaker_id": "ben",
+        "speaker_name": "Ben",
+        "text": "Sit down, please.",
+        "text_status": "verified",
+        "start_ms": 2676,
+        "end_ms": 4359
+      },
+      {
+        "turn_id": "l0_holdout-4",
+        "speaker_id": "ben",
+        "speaker_name": "Ben",
+        "text": "Open the window.",
+        "text_status": "verified",
+        "start_ms": 4709,
+        "end_ms": 5533
+      }
+    ]
+  },
+  "core_primary": {
+    "script_sha256": "ec1559b0c11e9437653d9d52f349477df3a252db8ac52ef3b7008329a30ae059",
+    "wav_sha256": "a5122b4f355a57096fc9f817a3da7746e79447ae1f43c8f3d2cb81b2f4fa5ead",
+    "engine": "windows_sapi",
+    "turns": [
+      {
+        "turn_id": "core_primary-1",
+        "speaker_id": "alice",
+        "speaker_name": "Alice",
+        "text": "I could finish the draft by noon, actually I couldn't reach the client.",
+        "text_status": "verified",
+        "start_ms": 0,
+        "end_ms": 4721,
+        "audio_spans": {
+          "could": {
+            "start_ms": 266,
+            "end_ms": 649,
+            "quote": "could"
+          },
+          "couldnt": {
+            "start_ms": 3215,
+            "end_ms": 3752,
+            "quote": "couldn't"
+          }
+        }
+      },
+      {
+        "turn_id": "core_primary-2",
+        "speaker_id": "ben",
+        "speaker_name": "Ben",
+        "text": "Are you gonna send the notes today, or are we going to review them tomorrow?",
+        "text_status": "verified",
+        "start_ms": 5071,
+        "end_ms": 9928,
+        "audio_spans": {
+          "gonna": {
+            "start_ms": 5561,
+            "end_ms": 5983,
+            "quote": "gonna"
+          },
+          "going_to": {
+            "start_ms": 8153,
+            "end_ms": 8818,
+            "quote": "going to"
+          }
+        }
+      },
+      {
+        "turn_id": "core_primary-3",
+        "speaker_id": "alice",
+        "speaker_name": "Alice",
+        "text": "Did you check the server logs before you left?",
+        "text_status": "verified",
+        "start_ms": 10278,
+        "end_ms": 12854,
+        "audio_spans": {
+          "did_you": {
+            "start_ms": 10278,
+            "end_ms": 10792,
+            "quote": "Did you"
+          }
+        }
+      },
+      {
+        "turn_id": "core_primary-4",
+        "speaker_id": "ben",
+        "speaker_name": "Ben",
+        "text": "I checked them before lunch. The server looks fine now.",
+        "text_status": "verified",
+        "start_ms": 13204,
+        "end_ms": 16742
+      }
+    ]
+  },
+  "core_holdout": {
+    "script_sha256": "f8e056ba0637e9a625fbc60fdd698985dbb19c1e880158b40bd70693001271d1",
+    "wav_sha256": "8b3d627056090f7250091b62cf6e3ef2963b4f2a32b386df0fdcd95536e8c915",
+    "engine": "windows_sapi",
+    "turns": [
+      {
+        "turn_id": "core_holdout-1",
+        "speaker_id": "claire",
+        "speaker_name": "Claire",
+        "text": "I could take the early train, but I couldn't find my ticket.",
+        "text_status": "verified",
+        "start_ms": 0,
+        "end_ms": 2953
+      },
+      {
+        "turn_id": "core_holdout-2",
+        "speaker_id": "claire",
+        "speaker_name": "Claire",
+        "text": "I couldn't hear the name over the music.",
+        "text_status": "verified",
+        "start_ms": 3303,
+        "end_ms": 4885
+      },
+      {
+        "turn_id": "core_holdout-3",
+        "speaker_id": "claire",
+        "speaker_name": "Claire",
+        "text": "I'm gonna leave a note before I go.",
+        "text_status": "verified",
+        "start_ms": 5235,
+        "end_ms": 6769
+      },
+      {
+        "turn_id": "core_holdout-4",
+        "speaker_id": "claire",
+        "speaker_name": "Claire",
+        "text": "Did you save a copy of the receipt?",
+        "text_status": "verified",
+        "start_ms": 7119,
+        "end_ms": 8714
+      }
+    ]
+  },
+  "adv_meeting_3m": {
+    "script_sha256": "34e99ba5b93f3015ab33130ad5940d78f406c50530a6a378f7ba1745286cd8a2",
+    "wav_sha256": "b69af7d5ecf0e09e696e02d5e987ac484d2250f0b57e5474d0cf3e3edc60141a",
+    "engine": "windows_sapi",
+    "turns": [
+      {
+        "turn_id": "adv_meeting_3m-1",
+        "speaker_id": "alice",
+        "speaker_name": "Alice",
+        "text": "Thanks for joining. We need a launch decision today, and I'd like to leave with a clear owner for each next step.",
+        "text_status": "verified",
+        "start_ms": 0,
+        "end_ms": 7659
+      },
+      {
+        "turn_id": "adv_meeting_3m-2",
+        "speaker_id": "ben",
+        "speaker_name": "Ben",
+        "text": "I still think we should launch on Friday. The support team has people ready, and our customers already expect an update.",
+        "text_status": "verified",
+        "start_ms": 8009,
+        "end_ms": 16519
+      },
+      {
+        "turn_id": "adv_meeting_3m-3",
+        "speaker_id": "claire",
+        "speaker_name": "Claire",
+        "text": "I see your point, though I'm slightly hesitant to sign off before we see how the latest mobile build holds up on older phones.",
+        "text_status": "verified",
+        "start_ms": 16869,
+        "end_ms": 23846
+      },
+      {
+        "turn_id": "adv_meeting_3m-4",
+        "speaker_id": "ben",
+        "speaker_name": "Ben",
+        "text": "Can I jump in? The last test passed on my phone. Is the older phone test really enough to change our date?",
+        "text_status": "verified",
+        "start_ms": 23196,
+        "end_ms": 31580
+      },
+      {
+        "turn_id": "adv_meeting_3m-5",
+        "speaker_id": "alice",
+        "speaker_name": "Alice",
+        "text": "It could be. Claire, can you share the crash numbers and tell us which group you tested?",
+        "text_status": "verified",
+        "start_ms": 31930,
+        "end_ms": 38226
+      },
+      {
+        "turn_id": "adv_meeting_3m-6",
+        "speaker_id": "claire",
+        "speaker_name": "Claire",
+        "text": "The old build was at one percent. The new build hit six percent on older phones using a slow connection.",
+        "text_status": "verified",
+        "start_ms": 38576,
+        "end_ms": 44748
+      },
+      {
+        "turn_id": "adv_meeting_3m-7",
+        "speaker_id": "ben",
+        "speaker_name": "Ben",
+        "text": "Six percent? Just to check, is that six percent of all sessions or just the test group on older phones?",
+        "text_status": "verified",
+        "start_ms": 45098,
+        "end_ms": 53277
+      },
+      {
+        "turn_id": "adv_meeting_3m-8",
+        "speaker_id": "claire",
+        "speaker_name": "Claire",
+        "text": "Just that group. The app crashes when a user opens the home screen after losing the network.",
+        "text_status": "verified",
+        "start_ms": 53627,
+        "end_ms": 59316
+      },
+      {
+        "turn_id": "adv_meeting_3m-9",
+        "speaker_id": "alice",
+        "speaker_name": "Alice",
+        "text": "That group includes some of our biggest customers. If they can't open the app, support can't solve it on the phone.",
+        "text_status": "verified",
+        "start_ms": 59666,
+        "end_ms": 67718
+      },
+      {
+        "turn_id": "adv_meeting_3m-10",
+        "speaker_id": "ben",
+        "speaker_name": "Ben",
+        "text": "All right. With that crash rate, I take back what I said. Let's move the launch from Friday to Tuesday.",
+        "text_status": "verified",
+        "start_ms": 68068,
+        "end_ms": 76611
+      },
+      {
+        "turn_id": "adv_meeting_3m-11",
+        "speaker_id": "alice",
+        "speaker_name": "Alice",
+        "text": "Tuesday works if we keep the fix small. When you say freeze the build, do you mean the web build too?",
+        "text_status": "verified",
+        "start_ms": 76961,
+        "end_ms": 84122
+      },
+      {
+        "turn_id": "adv_meeting_3m-12",
+        "speaker_id": "ben",
+        "speaker_name": "Ben",
+        "text": "No. Freeze the mobile build only. The web build can keep moving because it doesn't share that code.",
+        "text_status": "verified",
+        "start_ms": 84472,
+        "end_ms": 92087
+      },
+      {
+        "turn_id": "adv_meeting_3m-13",
+        "speaker_id": "claire",
+        "speaker_name": "Claire",
+        "text": "I'll verify the hotfix at four this afternoon. I'll test the older phones with a slow connection, then report back here.",
+        "text_status": "verified",
+        "start_ms": 92437,
+        "end_ms": 99941
+      },
+      {
+        "turn_id": "adv_meeting_3m-14",
+        "speaker_id": "alice",
+        "speaker_name": "Alice",
+        "text": "I'll send the customer notice at six this evening. I'll give them the Tuesday date and a short reason for the delay.",
+        "text_status": "verified",
+        "start_ms": 100291,
+        "end_ms": 107416
+      },
+      {
+        "turn_id": "adv_meeting_3m-15",
+        "speaker_id": "ben",
+        "speaker_name": "Ben",
+        "text": "Good. I'll freeze the mobile build as soon as we end this call, and I'll tell the support team about the change.",
+        "text_status": "verified",
+        "start_ms": 107766,
+        "end_ms": 115471
+      },
+      {
+        "turn_id": "adv_meeting_3m-16",
+        "speaker_id": "claire",
+        "speaker_name": "Claire",
+        "text": "What should we do if the crash rate is still high after the fix? I'd like us to agree on that now.",
+        "text_status": "verified",
+        "start_ms": 115821,
+        "end_ms": 121293
+      },
+      {
+        "turn_id": "adv_meeting_3m-17",
+        "speaker_id": "alice",
+        "speaker_name": "Alice",
+        "text": "If it stays above one percent, we'll keep the mobile build frozen and meet again tomorrow morning.",
+        "text_status": "verified",
+        "start_ms": 121643,
+        "end_ms": 127604
+      },
+      {
+        "turn_id": "adv_meeting_3m-18",
+        "speaker_id": "ben",
+        "speaker_name": "Ben",
+        "text": "That sounds fair. We can still prepare the release notes today, then update them after Claire posts her results.",
+        "text_status": "verified",
+        "start_ms": 127954,
+        "end_ms": 136094
+      },
+      {
+        "turn_id": "adv_meeting_3m-19",
+        "speaker_id": "claire",
+        "speaker_name": "Claire",
+        "text": "I'll put the device list and the crash numbers in the same note so support can answer questions from customers.",
+        "text_status": "verified",
+        "start_ms": 136444,
+        "end_ms": 142039
+      },
+      {
+        "turn_id": "adv_meeting_3m-20",
+        "speaker_id": "alice",
+        "speaker_name": "Alice",
+        "text": "To recap, Tuesday is the plan. Ben freezes mobile, Claire verifies the hotfix at four, and I send the notice at six.",
+        "text_status": "verified",
+        "start_ms": 142389,
+        "end_ms": 152360
+      },
+      {
+        "turn_id": "adv_meeting_3m-21",
+        "speaker_id": "ben",
+        "speaker_name": "Ben",
+        "text": "Agreed. I'll post when the freeze is in place so nobody starts a new mobile build by mistake.",
+        "text_status": "verified",
+        "start_ms": 152710,
+        "end_ms": 159278
+      },
+      {
+        "turn_id": "adv_meeting_3m-22",
+        "speaker_id": "claire",
+        "speaker_name": "Claire",
+        "text": "Great. I'll run the network test first and write down the results before I leave for the day.",
+        "text_status": "verified",
+        "start_ms": 159628,
+        "end_ms": 165000
+      }
+    ]
+  },
+  "adv_holdout_call": {
+    "script_sha256": "47364a02fea3c0807169f01660ed45f6731da2250c6afa8ad498e61e3ecb4ff7",
+    "wav_sha256": "7e04e03ffbaf5c85cdd41b6c7c0946ee669c2998d426792f9212133c88fc9ae4",
+    "engine": "windows_sapi",
+    "turns": [
+      {
+        "turn_id": "adv_holdout_call-1",
+        "speaker_id": "david",
+        "speaker_name": "David",
+        "text": "Hi, a quick update from support. We have enough people for the Tuesday launch.",
+        "text_status": "verified",
+        "start_ms": 0,
+        "end_ms": 5348
+      },
+      {
+        "turn_id": "adv_holdout_call-2",
+        "speaker_id": "david",
+        "speaker_name": "David",
+        "text": "Please hold the mobile build until the network test passes. The web build can go ahead.",
+        "text_status": "verified",
+        "start_ms": 5698,
+        "end_ms": 11043
+      },
+      {
+        "turn_id": "adv_holdout_call-3",
+        "speaker_id": "david",
+        "speaker_name": "David",
+        "text": "Maya will check the fix at three this afternoon. I'll send the customer notice at five if Maya gives the all clear.",
+        "text_status": "verified",
+        "start_ms": 11393,
+        "end_ms": 18134
+      },
+      {
+        "turn_id": "adv_holdout_call-4",
+        "speaker_id": "david",
+        "speaker_name": "David",
+        "text": "If the test fails, call me first so support can update the message before it goes out.",
+        "text_status": "verified",
+        "start_ms": 18484,
+        "end_ms": 23632
+      }
+    ]
+  }
+}

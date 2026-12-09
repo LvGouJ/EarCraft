@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# SQLite WAL sidecars (keep data/earcraft.sqlite3 tracked)
+data/*.sqlite3-wal
+data/*.sqlite3-shm
+
+# Android build artifacts
+apps/android/.gradle/
+apps/android/local.properties
+apps/android/app/build/
+apps/android/build/
+
+# HarmonyOS build artifacts
+apps/harmonyos/.hvigor/
+apps/harmonyos/oh_modules/
+apps/harmonyos/entry/build/
+apps/harmonyos/build/
+apps/harmonyos/.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
