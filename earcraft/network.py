@@ -3,6 +3,23 @@ import ipaddress
 import socket
 
 
+def pick_available_port(host: str, preferred_port: int, *, max_attempts: int = 50) -> int:
+    if preferred_port == 0:
+        return 0
+    if not 1 <= preferred_port <= 65535 or max_attempts < 1:
+        raise ValueError("端口须在 1 到 65535 之间，探测次数须为正数")
+    for port in range(preferred_port, min(65536, preferred_port + max_attempts)):
+        with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as probe:
+            try:
+                probe.bind((host, port))
+            except OSError:
+                continue
+            return port
+    with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as probe:
+        probe.bind((host, 0))
+        return probe.getsockname()[1]
+
+
 def _lan_ipv4(host):
     try:
         ip = ipaddress.ip_address(host)

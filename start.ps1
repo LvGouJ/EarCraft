@@ -24,11 +24,41 @@ if (-not $PythonCmd) {
 }
 
 $HostAddr = '127.0.0.1'
+$PreferredPort = $Port
+$BindAddress = [System.Net.IPAddress]::Loopback
+if ($Lan) { $BindAddress = [System.Net.IPAddress]::Any }
+if ($Port -lt 0 -or $Port -gt 65535) { throw '端口须在 0 到 65535 之间。' }
+$SelectedPort = $null
+if ($Port -ne 0) {
+    for ($Candidate = $Port; $Candidate -le [Math]::Min(65535, $Port + 49); $Candidate++) {
+        $Listener = [System.Net.Sockets.TcpListener]::new($BindAddress, $Candidate)
+        try {
+            $Listener.Start()
+            $SelectedPort = $Candidate
+            break
+        } catch [System.Net.Sockets.SocketException] {
+            # Try the next port; do not enable ReuseAddress.
+        } finally {
+            $Listener.Stop()
+        }
+    }
+}
+if ($null -eq $SelectedPort) {
+    $Listener = [System.Net.Sockets.TcpListener]::new($BindAddress, 0)
+    try {
+        $Listener.Start()
+        $SelectedPort = $Listener.LocalEndpoint.Port
+    } finally { $Listener.Stop() }
+}
+$Port = $SelectedPort
+if ($PreferredPort -ne 0 -and $Port -ne $PreferredPort) {
+    Write-Host "端口 $PreferredPort 已被占用，已自动切换至空闲端口 $Port" -ForegroundColor Yellow
+}
 $BaseUrl = "http://${HostAddr}:${Port}/"
 Write-Host "正在启动 EarCraft 1.0 ($Engine 引擎) -> $BaseUrl" -ForegroundColor Cyan
 
 $env:PYTHONUTF8 = '1'
-$ArgsList = @('server.py', '--port', "$Port", '--engine', $Engine)
+$ArgsList = @('server.py', '--port', "$Port", '--strict-port', '--engine', $Engine)
 if ($Lan) { $ArgsList += '--lan' }
 
 $Proc = Start-Process -FilePath $PythonCmd -ArgumentList $ArgsList -WorkingDirectory $ProjectRoot -PassThru -WindowStyle Hidden

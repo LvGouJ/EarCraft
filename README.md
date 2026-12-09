@@ -34,6 +34,8 @@ EarCraft 1.0 是一套练习英语精听与真实迁移能力的训练工具，�
 
 ## 快速启动
 
+默认端口 `8765` 被占用时，启动器和 `server.py` 会自动向上寻找空闲端口（最多 50 次，再由系统分配），并打印实际访问地址。需要固定端口时用 `python server.py --strict-port`；端口被占用会明确报错退出。直接用 Python 启动时，可加 `--open-browser` 在服务就绪后自动打开浏览器。
+
 ```powershell
 # 一键启动（自动打开 http://127.0.0.1:8765/）
 .\start.ps1
@@ -49,6 +51,16 @@ python server.py --engine stdlib
 ```
 
 默认只绑定 `127.0.0.1:8765`；加 `--lan` 或 `-Lan` 后才允许局域网设备连接。首次启动会自动初始化 `data/earcraft.sqlite3` 并加载三套内置示例包。
+
+### Windows 免装 Python 便携桌面版 (`EarCraft.exe`)
+
+在 GitHub Actions 的 **Build EarCraft Windows EXE** 工作流中下载 `EarCraft-1.0.0-windows-x64`，解压 ZIP 后双击 `EarCraft/EarCraft.exe`。无需安装 Python，程序使用标准库引擎，就绪后自动打开默认浏览器；端口被占会自动换空闲端口。保持控制台窗口开启，关闭此窗口即可安全退出并释放端口。命令行加 `--no-browser` 可关闭自动打开浏览器。
+
+双击同目录的 `启动局域网扫码版.bat`，在页面的「跨端连接」让同一 Wi-Fi 的手机或平板扫码；Windows 防火墙提示时允许 EarCraft 在专用网络上通信。
+
+解压目录可写时，素材与成绩直接保存在程序旁的 `media/`、`data/`，整个目录可便携移动。目录只读时，程序会把初始素材和数据库复制到 `%LOCALAPPDATA%\EarCraft`（无此变量时用用户主目录下的 `EarCraft`），保留该目录中已有的成绩和文件。分发包包含素材、听力点和题目，个人作答记录不随包导出。
+
+本地构建需安装 PyInstaller，然后运行 `python -B scripts/build_windows_exe.py`，生成 `dist/windows/EarCraft-1.0.0-windows-x64.zip`。仅验收资源可运行 `python -B scripts/build_windows_exe.py --stage-only dist/windows-stage`（输出目录须为空且位于项目内），无需安装 PyInstaller。云端构建会实际运行 EXE，检查首页、素材包、音频 Range 响应和端口占用回落。
 
 ## 纯离线独立 App（纯血鸿蒙 NEXT `.hap` 与安卓 `.apk`）
 
